@@ -1,0 +1,19 @@
+{
+  "state": "PUBLIC_EXPORT_AUDIT_PASSED",
+  "observed_UTC": "2026-12-29T18:34:16.664220+00:00",
+  "blocking_findings": 0,
+  "findings": [],
+  "text_files_checked": 318,
+  "python_syntax_checks_passed": 307,
+  "source_hashes_verified": 305,
+  "exact_normalized_source_files": 264,
+  "fixture_anonymized_source_files": 41,
+  "credential_or_private_data_pattern_categories_checked": 10,
+  "original_git_history_copied": false,
+  "scope": "allowlist + syntax + hashes + literal pattern scan + focused synthetic tests",
+  "limitations": [
+    "Pattern checks are not a proof that every possible secret type is detectable.",
+    "No complete private application or live device/OTP test was run.",
+    "Outside-scope imports are listed in SOURCE_MANIFEST.json."
+  ]
+}

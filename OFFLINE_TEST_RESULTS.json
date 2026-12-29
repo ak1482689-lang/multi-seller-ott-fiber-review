@@ -1,0 +1,28 @@
+{
+  "state": "PASSED",
+  "scope": "focused synthetic export tests, not live or full private suite",
+  "files": [
+    "tests/test_jio_tv_input.py",
+    "tests/test_jio_tv_input_journal.py"
+  ],
+  "counts": {
+    "passed": 107,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+  },
+  "exit_code": 0,
+  "seconds": 8.844,
+  "runtime_credentials_loaded": false,
+  "network_enabled": false,
+  "device_actions": 0,
+  "OTP_requests_or_Submit_actions": 0,
+  "external_process_allowlist": [
+    "synthetic_ocr.py using this Python only"
+  ],
+  "excluded_from_focused_run": [
+    "Full-app integration tests needing omitted private-app modules/fixtures",
+    "Native OCR pipeline and broad cross-module navigation/entry tests; not qualified in this filtered export",
+    "Observer image/digit fixtures require consistent geometry/fragment regeneration after anonymization"
+  ]
+}

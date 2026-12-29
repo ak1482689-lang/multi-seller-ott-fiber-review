@@ -1,0 +1,29 @@
+{
+  "status": "PUBLIC_REVIEW_ONLY_NOT_A_LIVE_FIX",
+  "device_observation_UTC": "2026-12-29T17:47:10.570169+00:00",
+  "worker_task": "Disabled",
+  "worker_processes": 0,
+  "broker_processes": 0,
+  "adb_get_state_seconds": 0.781,
+  "monkey_capability_seconds": 0.610,
+  "limiter_capability_seconds": 0.781,
+  "probe_timeout_seconds": 20,
+  "historical_failure": {
+    "phase": "typing_monkey_probe",
+    "reason": "tv_input_adb_timeout",
+    "subsequent_hold": "tv_runtime_held"
+  },
+  "historical_failure_reproduced_in_fresh_probes": false,
+  "last_test_cancelled": true,
+  "uncertain_intent": "unknown_no_replay_closed",
+  "replay_authorized": false,
+  "pending_device_intents": 0,
+  "stored_standby": "consumed_not_current_visual_proof",
+  "installed_code_equals_cloud_release": false,
+  "new_device_inputs_for_publication": 0,
+  "new_OTP_or_Submit_actions_for_publication": 0,
+  "new_TV_screen_reads_for_publication": 0,
+  "production_changes_or_deployments_for_publication": 0,
+  "full_live_activation_delivery_and_blank_standby_verified": false,
+  "next_step": "Review the exact public source commit; agree the next targeted safe diagnostic before any runtime action."
+}

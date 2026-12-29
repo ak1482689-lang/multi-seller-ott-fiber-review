@@ -1,0 +1,2557 @@
+{
+  "kind": "public-fiber-review-source-export-v1",
+  "history_included": false,
+  "production_ready": false,
+  "private_runtime_files_included": false,
+  "files": [
+    {
+      "path": "admin/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "installed_normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 0
+    },
+    {
+      "path": "admin/jio_login.py",
+      "sha256": "f7ea18e03ca5616b977dc1b95dcbe447bf1dc5723e0e5a3225923e5d59c37c9e",
+      "installed_normalized_sha256": "f7ea18e03ca5616b977dc1b95dcbe447bf1dc5723e0e5a3225923e5d59c37c9e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 18545
+    },
+    {
+      "path": "admin/jio_mode.py",
+      "sha256": "b30285dadf760d8e4f6e7de0decafaa2b086c38d492399c6f5ad4e1a676314b3",
+      "installed_normalized_sha256": "b30285dadf760d8e4f6e7de0decafaa2b086c38d492399c6f5ad4e1a676314b3",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7210
+    },
+    {
+      "path": "config.py",
+      "sha256": "edf9e4f5593e6065e10101f4ce9b692cdbfa10b3d72924f8adbc44cea36b5690",
+      "installed_normalized_sha256": "edf9e4f5593e6065e10101f4ce9b692cdbfa10b3d72924f8adbc44cea36b5690",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 16894
+    },
+    {
+      "path": "database/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "installed_normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 0
+    },
+    {
+      "path": "database/connection.py",
+      "sha256": "f788ddf5a4c0e8e182d63ded913ff5692fa6470f34e83b4522139f39652ccc64",
+      "installed_normalized_sha256": "f788ddf5a4c0e8e182d63ded913ff5692fa6470f34e83b4522139f39652ccc64",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 32576
+    },
+    {
+      "path": "database/models.py",
+      "sha256": "f8d0ce4191d89f92126446fdbbc96b42dc0262947bc14dfb83ff40fd468195fb",
+      "installed_normalized_sha256": "f8d0ce4191d89f92126446fdbbc96b42dc0262947bc14dfb83ff40fd468195fb",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 49433
+    },
+    {
+      "path": "handlers/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "installed_normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 0
+    },
+    {
+      "path": "handlers/jio_automation.py",
+      "sha256": "da979e58bbc7d1f78b011d6355a9d8969a1f6386cbd50c989821682158a90409",
+      "installed_normalized_sha256": "da979e58bbc7d1f78b011d6355a9d8969a1f6386cbd50c989821682158a90409",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 126748
+    },
+    {
+      "path": "handlers/jio_paid_details.py",
+      "sha256": "677c917816d66d3ae70e8657ebe78bd3dd2676a5311c55decfe8568693bd9ea0",
+      "installed_normalized_sha256": "677c917816d66d3ae70e8657ebe78bd3dd2676a5311c55decfe8568693bd9ea0",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 16902
+    },
+    {
+      "path": "tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "installed_normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 0
+    },
+    {
+      "path": "tests/test_jio_abandoned_otp_handoff.py",
+      "sha256": "7a904316cd79f5c6770de62f78e7d800e5b3f730b66defbc9851a3e504b8411a",
+      "installed_normalized_sha256": "7a904316cd79f5c6770de62f78e7d800e5b3f730b66defbc9851a3e504b8411a",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9599
+    },
+    {
+      "path": "tests/test_jio_activation_cleanup_outcome.py",
+      "sha256": "4fdc837b2bc2fbf796a59709ed00edac444ef9840bb3d0c9750355d6a59285de",
+      "installed_normalized_sha256": "4fdc837b2bc2fbf796a59709ed00edac444ef9840bb3d0c9750355d6a59285de",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 15849
+    },
+    {
+      "path": "tests/test_jio_admin_stop.py",
+      "sha256": "34277ea4099793d9eebcb27fdecb5a86d96bbeae526ca46931d42d3d3f007dff",
+      "installed_normalized_sha256": "01f7f914a462270d68fd05d75a4c9a106575b254aba03d60cd07b7fda0acc7f8",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 3
+      },
+      "bytes": 3105
+    },
+    {
+      "path": "tests/test_jio_app_selection_boundary.py",
+      "sha256": "3eaded8fd04897e986a6d9cdf6c75d663ac1e058ba3db7ec948f66d50faa0239",
+      "installed_normalized_sha256": "3eaded8fd04897e986a6d9cdf6c75d663ac1e058ba3db7ec948f66d50faa0239",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1855
+    },
+    {
+      "path": "tests/test_jio_automation.py",
+      "sha256": "e00c6930a235f8de2045bbc5183c6c6f9426688edcde59954dad21affbd58904",
+      "installed_normalized_sha256": "1d01049af34b2204cbabadb682893e764a2a07e6af1a7bcb0259547dde76f18d",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 55
+      },
+      "bytes": 166826
+    },
+    {
+      "path": "tests/test_jio_buffered_otp_correction.py",
+      "sha256": "b12592e7433b27d09765d8061b8b4f731e4e02c60cb8aa80b7d9e429484bc3b3",
+      "installed_normalized_sha256": "b12592e7433b27d09765d8061b8b4f731e4e02c60cb8aa80b7d9e429484bc3b3",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 14458
+    },
+    {
+      "path": "tests/test_jio_checkpoint_speed.py",
+      "sha256": "d560ede1aa29131da9c6d59658964a6840552d190e21571f3d8d6a7090139d21",
+      "installed_normalized_sha256": "d560ede1aa29131da9c6d59658964a6840552d190e21571f3d8d6a7090139d21",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 25451
+    },
+    {
+      "path": "tests/test_jio_combined_confirmation.py",
+      "sha256": "541be2154cc7dfeab73f76dd6dd70ac104d502f352204d7b00c2f9bcca46cd3c",
+      "installed_normalized_sha256": "7dfcd2af57487dd4e7b45644f945b878af7b9a3100d220791575a41a11758572",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 2
+      },
+      "bytes": 9226
+    },
+    {
+      "path": "tests/test_jio_current_app_calibration.py",
+      "sha256": "df8e7639273cffa6040ff1a7bb82c53a2c174bc9a7009e717277d213fefbf675",
+      "installed_normalized_sha256": "df8e7639273cffa6040ff1a7bb82c53a2c174bc9a7009e717277d213fefbf675",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1813
+    },
+    {
+      "path": "tests/test_jio_customer_action_window.py",
+      "sha256": "0c18b64b040ed18d08d66ef727240693945a25c0ae8cf9cf4bf3d73411232a77",
+      "installed_normalized_sha256": "d6cfc04cb45c62427464cc6979dec16c4b66170592395513fbad35fbc7e1ae9d",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 3
+      },
+      "bytes": 15162
+    },
+    {
+      "path": "tests/test_jio_early_activation_delivery.py",
+      "sha256": "0c5b121308d378b751964f29e38976382168b0a1a7001258659c697695f2b85a",
+      "installed_normalized_sha256": "c7220ebb64011e70edb7835de7a81ce996eb9f4f5c59a4e69f76e8e4ed001cec",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 3
+      },
+      "bytes": 23742
+    },
+    {
+      "path": "tests/test_jio_early_rejection_notice.py",
+      "sha256": "384fbf4cbc1354963ae378965955f1ecb724f70974788819d25e6146375e36de",
+      "installed_normalized_sha256": "384fbf4cbc1354963ae378965955f1ecb724f70974788819d25e6146375e36de",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13727
+    },
+    {
+      "path": "tests/test_jio_experimental_phone_speed.py",
+      "sha256": "dfe369ae698e5f1f54fd53b4420170205dad04f6015b5e0425e1480ac73496d4",
+      "installed_normalized_sha256": "16213d8bd48e29b7f6d61ac459c56f94cf2d168b8fd84d40c7da614f9293aad2",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 3
+      },
+      "bytes": 13409
+    },
+    {
+      "path": "tests/test_jio_experimental_prelaunch_speed.py",
+      "sha256": "526db1a27d9643efb7ed4d8b06375972c4147fa65f3097090fe0b4f0f120b5fe",
+      "installed_normalized_sha256": "56638220e15a13899fae51a9b3be12bc070b74e14156947b7b0fc7952eaa7cee",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 1
+      },
+      "bytes": 17851
+    },
+    {
+      "path": "tests/test_jio_generate_capture_speed.py",
+      "sha256": "17522aa5f20a4520b2633fbabebd0f3ba80694a663aaa3346e85d94f2fbbea24",
+      "installed_normalized_sha256": "17522aa5f20a4520b2633fbabebd0f3ba80694a663aaa3346e85d94f2fbbea24",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 8938
+    },
+    {
+      "path": "tests/test_jio_masked_otp_destination.py",
+      "sha256": "8b28e37e08335f952e99f4cc09a14859b3e48ef05fda82e87d4c9a4935ba24f9",
+      "installed_normalized_sha256": "b4a0c1de3a1502552857bd3be3830c2b21860878101e40114a3203d4efb686c3",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 10
+      },
+      "bytes": 20214
+    },
+    {
+      "path": "tests/test_jio_mobile_replacement_safety.py",
+      "sha256": "b47c8281e5621975b1cc55c944e0be9787b292b90e5e8931ab881b46c50ee293",
+      "installed_normalized_sha256": "1277ec1e480c8be2df6046b799a9a545f02c82db38d600f5d2d26de2e47db991",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 2
+      },
+      "bytes": 17313
+    },
+    {
+      "path": "tests/test_jio_mode_routing_barrier.py",
+      "sha256": "2e3e992dcc8634162f30034d0d7b4b31d42b13f144822a8be9d746cae63b658e",
+      "installed_normalized_sha256": "2e3e992dcc8634162f30034d0d7b4b31d42b13f144822a8be9d746cae63b658e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 4496
+    },
+    {
+      "path": "tests/test_jio_number_confirmation_and_hold.py",
+      "sha256": "3a0b502c174c8a1ef51103885ed3aa965adacdccc7e185f814064f3b79cd182d",
+      "installed_normalized_sha256": "7c312ead502795eae8bcbda015b7181b8951cb4f65d2422a1f16d195aff5e6cc",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 2
+      },
+      "bytes": 12579
+    },
+    {
+      "path": "tests/test_jio_number_mode.py",
+      "sha256": "ff3f28fa9dcb8a9c7d8c935fec34cacbec107fab7d2fb1aacb253d40b7ad2054",
+      "installed_normalized_sha256": "ff3f28fa9dcb8a9c7d8c935fec34cacbec107fab7d2fb1aacb253d40b7ad2054",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 15085
+    },
+    {
+      "path": "tests/test_jio_otp_hold_worker.py",
+      "sha256": "ad65c11d4c7c7967ece3d1ef36319505f9a0ec7324d9b0087274fec8ee701876",
+      "installed_normalized_sha256": "f94035aaf8c8c78d649657c8424ffdffe77d4e3d288b3154f95286c9d59ce6c2",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 8
+      },
+      "bytes": 19117
+    },
+    {
+      "path": "tests/test_jio_otp_outcome_policy.py",
+      "sha256": "cd31ea6a1f37de488372189083cf2c164407e329a14fc768215c1e9b7245de3b",
+      "installed_normalized_sha256": "cd31ea6a1f37de488372189083cf2c164407e329a14fc768215c1e9b7245de3b",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 22014
+    },
+    {
+      "path": "tests/test_jio_otp_queue_races.py",
+      "sha256": "07dee29098010c051bc8e759966f3a2f39c8af2eca10fc053cb862360177d43f",
+      "installed_normalized_sha256": "07dee29098010c051bc8e759966f3a2f39c8af2eca10fc053cb862360177d43f",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 11146
+    },
+    {
+      "path": "tests/test_jio_otp_request_truth.py",
+      "sha256": "8d50638490943b35a01024e3d623d77085e766ea4b3ed6c76d25547f81348315",
+      "installed_normalized_sha256": "8d50638490943b35a01024e3d623d77085e766ea4b3ed6c76d25547f81348315",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10939
+    },
+    {
+      "path": "tests/test_jio_overlap_and_target.py",
+      "sha256": "6ab6ef3abc858b699973e909195df542dd9b0fa4f6069a83b2b064df585ddb7b",
+      "installed_normalized_sha256": "e9b3c9289e4f6962d91638ffb21996901589e749e4f7042603c1acb80afdc58a",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 1
+      },
+      "bytes": 9575
+    },
+    {
+      "path": "tests/test_jio_owner_login_ui.py",
+      "sha256": "4422e3ce0b53481290d33ef87646d23ff4bbb4f397449a7cbf0d324af1eb69b4",
+      "installed_normalized_sha256": "aa067b81eb2eceb714c7d9754b48c137238087ea099807a5f08d8922342d08ab",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 7
+      },
+      "bytes": 18538
+    },
+    {
+      "path": "tests/test_jio_owner_login_worker.py",
+      "sha256": "b8cba3eeabe5a2972380b90726f725eeb4e74fcfa1802349c84776874c4900db",
+      "installed_normalized_sha256": "a8a343e327fbec047da6dec14fb116fb838f067e8f3610131993757858c74d8f",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 6
+      },
+      "bytes": 9698
+    },
+    {
+      "path": "tests/test_jio_paid_details.py",
+      "sha256": "784541c1f649f594735cb54631d7f05b303a98aed1785cad529ff1137b21f496",
+      "installed_normalized_sha256": "7197f8e694311c92ad00eff88794325097706533d9cddd9369099d20e7c300dc",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 37
+      },
+      "bytes": 38433
+    },
+    {
+      "path": "tests/test_jio_preotp_customer_controls.py",
+      "sha256": "54f459e379e764ad370eeb033012a5ca33d80a7c1d5ccb7aac8d256d27fd51d4",
+      "installed_normalized_sha256": "47c8eab770abefbac3825c2f240bf4106ea466a435d2c7d1e9fa71657b50f0c1",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 3
+      },
+      "bytes": 32966
+    },
+    {
+      "path": "tests/test_jio_provider_request_recovery.py",
+      "sha256": "0032ad98a3aeb2197e14337d44246b3e392d76a9911b0a8b0522677e7e52b000",
+      "installed_normalized_sha256": "c0339694c7068d8c0df5fbff5adf7aa6f1d970a89f80d4d0e215ffb4820ec84c",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 1
+      },
+      "bytes": 16303
+    },
+    {
+      "path": "tests/test_jio_queued_otp_correction_worker.py",
+      "sha256": "4016543d6137bcd6d03db5516c4592f3113ae8ef2bc78d5f81ae653847115f2a",
+      "installed_normalized_sha256": "66cf448f4f34593b33f2e975707d4c1694e1be81b7dcc1d50ab7d346a103dd9b",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 2
+      },
+      "bytes": 13951
+    },
+    {
+      "path": "tests/test_jio_reconcile_resilience.py",
+      "sha256": "649facaae1cfaabe043d549adf4da1f3e833ce725346e0144b4bfe4892ede42a",
+      "installed_normalized_sha256": "649facaae1cfaabe043d549adf4da1f3e833ce725346e0144b4bfe4892ede42a",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1975
+    },
+    {
+      "path": "tests/test_jio_reconnect_20261201.py",
+      "sha256": "0b4cc39471962143a6ff3df52b5bf0d53a507f22d2321dfca8b9558145737a72",
+      "installed_normalized_sha256": "0b4cc39471962143a6ff3df52b5bf0d53a507f22d2321dfca8b9558145737a72",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9758
+    },
+    {
+      "path": "tests/test_jio_refund_owner_notice.py",
+      "sha256": "f8192441a9e03e2e0df21cf9952b37ea0dd7e56acd34021b64f8ab5d6ecbd3df",
+      "installed_normalized_sha256": "99a0f27c85c712802141182f2ea7711a3310ef81faf5b53076e694d414f5dd31",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 3
+      },
+      "bytes": 9205
+    },
+    {
+      "path": "tests/test_jio_renewal_mobile_lock.py",
+      "sha256": "195fdf4c094d7ef465443bf2623663d206fa9d2ffaae9a8747da3228c8812bb6",
+      "installed_normalized_sha256": "b41c8ba8418e4bd97b0addf97f0757f7b3bab4c4e621b8782b5516bf9673589d",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 16
+      },
+      "bytes": 6680
+    },
+    {
+      "path": "tests/test_jio_row_batch_safety.py",
+      "sha256": "587725a200df2f34bccfca5b7a87b37ac6e4340457c33d15ddbb606d7d735440",
+      "installed_normalized_sha256": "587725a200df2f34bccfca5b7a87b37ac6e4340457c33d15ddbb606d7d735440",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 3582
+    },
+    {
+      "path": "tests/test_jio_single_customer_completion.py",
+      "sha256": "0ff213b270941f1bafc1d29763c7819bf4affa674ab32a729832aad5d1648273",
+      "installed_normalized_sha256": "03b71d8d1e2dd9593d17219b279a4fbc4be17e2138a40f76e1b7ed07ac9275fe",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 12
+      },
+      "bytes": 16250
+    },
+    {
+      "path": "tests/test_jio_tv_activation_binding.py",
+      "sha256": "eced3323991913c8c7031448dc66f30ff9a5d40fff4a62798d9cc2da2d4dfea6",
+      "installed_normalized_sha256": "eced3323991913c8c7031448dc66f30ff9a5d40fff4a62798d9cc2da2d4dfea6",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 16208
+    },
+    {
+      "path": "tests/test_jio_tv_activation_binding_negative.py",
+      "sha256": "47ee48cc49b8c20aa37f90f2e4bc9672c176e2176f8f5e7b76ab3c1ed5b58924",
+      "installed_normalized_sha256": "5b4f4bedfe59cd5b4baa36048530fc3ef187d298a033268b97b2384121dfff97",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 2
+      },
+      "bytes": 12376
+    },
+    {
+      "path": "tests/test_jio_tv_activation_completion.py",
+      "sha256": "38d1aac4a19dcd436622b25c194088822854b24155ccb9c2b025a894761c2d6b",
+      "installed_normalized_sha256": "38d1aac4a19dcd436622b25c194088822854b24155ccb9c2b025a894761c2d6b",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 11460
+    },
+    {
+      "path": "tests/test_jio_tv_activation_completion_negative.py",
+      "sha256": "4267f64704fee71fd8af916f668c9cb5c4ecf1aca6e7743899f60ef86e8fe808",
+      "installed_normalized_sha256": "4267f64704fee71fd8af916f668c9cb5c4ecf1aca6e7743899f60ef86e8fe808",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 19699
+    },
+    {
+      "path": "tests/test_jio_tv_activation_flow.py",
+      "sha256": "30adf816b79d48fb882422bb877dffcf0f0b67cb7730c78e6dc8ea511e6433c7",
+      "installed_normalized_sha256": "30adf816b79d48fb882422bb877dffcf0f0b67cb7730c78e6dc8ea511e6433c7",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 16463
+    },
+    {
+      "path": "tests/test_jio_tv_activation_intent.py",
+      "sha256": "06bcdb8db8b8983d77d947ac53c000cea405beb609032e02c8e618261c258849",
+      "installed_normalized_sha256": "06bcdb8db8b8983d77d947ac53c000cea405beb609032e02c8e618261c258849",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13225
+    },
+    {
+      "path": "tests/test_jio_tv_activation_intent_negative.py",
+      "sha256": "b0121ca6c13cafb6956cb9f406d982bc1f3364ac3f54f8f248753dc1c269a4d5",
+      "installed_normalized_sha256": "b0121ca6c13cafb6956cb9f406d982bc1f3364ac3f54f8f248753dc1c269a4d5",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13533
+    },
+    {
+      "path": "tests/test_jio_tv_activation_open.py",
+      "sha256": "7523013e0cac2b71a848f805272582158946e39f3a228b1fae2bb900a29d8440",
+      "installed_normalized_sha256": "7523013e0cac2b71a848f805272582158946e39f3a228b1fae2bb900a29d8440",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 14845
+    },
+    {
+      "path": "tests/test_jio_tv_activation_open_negative.py",
+      "sha256": "d6f5c3e2bdcec5008b8bda6f50dc5603c352f58533b071bd534ad7ad1774e5ad",
+      "installed_normalized_sha256": "d6f5c3e2bdcec5008b8bda6f50dc5603c352f58533b071bd534ad7ad1774e5ad",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 16576
+    },
+    {
+      "path": "tests/test_jio_tv_activation_proof_dispatch.py",
+      "sha256": "608bcc09e4230d6ec3034923aced614740c7489dd48c2f0c90289d706b1a3bc7",
+      "installed_normalized_sha256": "608bcc09e4230d6ec3034923aced614740c7489dd48c2f0c90289d706b1a3bc7",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10207
+    },
+    {
+      "path": "tests/test_jio_tv_activation_recovery.py",
+      "sha256": "aabe7f0eb7355780d5e0064200b2dd72f44519fe04217127457188a24efd02b6",
+      "installed_normalized_sha256": "aabe7f0eb7355780d5e0064200b2dd72f44519fe04217127457188a24efd02b6",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 8859
+    },
+    {
+      "path": "tests/test_jio_tv_activation_runtime.py",
+      "sha256": "b140596e7fefc6d00f4a4d1a9bca7e085562a6b570845d8686e41a427f9a76c7",
+      "installed_normalized_sha256": "b140596e7fefc6d00f4a4d1a9bca7e085562a6b570845d8686e41a427f9a76c7",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 16366
+    },
+    {
+      "path": "tests/test_jio_tv_app_action_dispatch.py",
+      "sha256": "0d911887e44d76ac06a507a9184175ee073df15acc8590f169cda209c64e1955",
+      "installed_normalized_sha256": "0d911887e44d76ac06a507a9184175ee073df15acc8590f169cda209c64e1955",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 5623
+    },
+    {
+      "path": "tests/test_jio_tv_app_action_gate.py",
+      "sha256": "f4c49fe57800b5adf96265d3fa4861f3bcbe7533ba04addc1b80ddd8715b8e8c",
+      "installed_normalized_sha256": "f4c49fe57800b5adf96265d3fa4861f3bcbe7533ba04addc1b80ddd8715b8e8c",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13545
+    },
+    {
+      "path": "tests/test_jio_tv_app_entry.py",
+      "sha256": "60e5ce8d77f12edd2af0cbc3e78d26b4ecf068b4f1751abf74f54a303a822e54",
+      "installed_normalized_sha256": "60e5ce8d77f12edd2af0cbc3e78d26b4ecf068b4f1751abf74f54a303a822e54",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 11425
+    },
+    {
+      "path": "tests/test_jio_tv_app_proof.py",
+      "sha256": "c27a92db59baf8fc8600c8bcc6e221ae533fcf777bcd96eaac57c7c908303237",
+      "installed_normalized_sha256": "200b2023913ee25592e8ab1903d56f6d21fbefef0e15d433850b7bf8ecc7db1f",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 3
+      },
+      "bytes": 17036
+    },
+    {
+      "path": "tests/test_jio_tv_apps_checkpoint.py",
+      "sha256": "f0d83f5e0ac25532c9300a0be04ffe57d0517e7a88f1fb69204768ebd5ef014f",
+      "installed_normalized_sha256": "f0d83f5e0ac25532c9300a0be04ffe57d0517e7a88f1fb69204768ebd5ef014f",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 15139
+    },
+    {
+      "path": "tests/test_jio_tv_apps_return.py",
+      "sha256": "e2f3ba23b1e0517ae3dcad37ffebfeca866f980e4bcaed44de647de2c64020ba",
+      "installed_normalized_sha256": "e2f3ba23b1e0517ae3dcad37ffebfeca866f980e4bcaed44de647de2c64020ba",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9155
+    },
+    {
+      "path": "tests/test_jio_tv_async_drain_receipt.py",
+      "sha256": "07f3edc90a61648c2395e7f55e7213bee9eb255c5df9a52582c77b6d7f022e33",
+      "installed_normalized_sha256": "07f3edc90a61648c2395e7f55e7213bee9eb255c5df9a52582c77b6d7f022e33",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 14289
+    },
+    {
+      "path": "tests/test_jio_tv_async_owner.py",
+      "sha256": "a8eca7d6783489e181bdd9df01485589a0c8a56f4ba6577bd03dd2d7488c085c",
+      "installed_normalized_sha256": "a8eca7d6783489e181bdd9df01485589a0c8a56f4ba6577bd03dd2d7488c085c",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 11202
+    },
+    {
+      "path": "tests/test_jio_tv_backend_barrier.py",
+      "sha256": "8242d6fbd5982d64ce66fe54c083c9de255c0e55f771013455541c31b281e1a1",
+      "installed_normalized_sha256": "04f4e6e09c831e918c272eda61a328a4d1cbc81d3c07e36e9d0509eb73051780",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 2
+      },
+      "bytes": 17529
+    },
+    {
+      "path": "tests/test_jio_tv_cache_boundary.py",
+      "sha256": "8f1f534dc0089dacef650a940a9803326d37455372dbf989d0c90129f4748f0d",
+      "installed_normalized_sha256": "8f1f534dc0089dacef650a940a9803326d37455372dbf989d0c90129f4748f0d",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7132
+    },
+    {
+      "path": "tests/test_jio_tv_challenge_pin.py",
+      "sha256": "9576ac005be2248ff865f0835bf8fc68738e36afe66cb4e3e6234df6a0588dc1",
+      "installed_normalized_sha256": "9576ac005be2248ff865f0835bf8fc68738e36afe66cb4e3e6234df6a0588dc1",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 11393
+    },
+    {
+      "path": "tests/test_jio_tv_cleanup_caller.py",
+      "sha256": "42d826690b317bf6362b95796ecfafa77a2d15edd51b5d3753a77723f17f0116",
+      "installed_normalized_sha256": "42d826690b317bf6362b95796ecfafa77a2d15edd51b5d3753a77723f17f0116",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 16060
+    },
+    {
+      "path": "tests/test_jio_tv_cleanup_runtime.py",
+      "sha256": "6c8f8ce6230aaff2552173f8f0781c9c1f99c5672078faef497f2b1a731d18f2",
+      "installed_normalized_sha256": "6c8f8ce6230aaff2552173f8f0781c9c1f99c5672078faef497f2b1a731d18f2",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9407
+    },
+    {
+      "path": "tests/test_jio_tv_idle_cleanup.py",
+      "sha256": "36d0790e20c994522cf2b1d888c36b5fabefcc6dabece444ae8d0bc162bb5022",
+      "installed_normalized_sha256": "36d0790e20c994522cf2b1d888c36b5fabefcc6dabece444ae8d0bc162bb5022",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 24483
+    },
+    {
+      "path": "tests/test_jio_tv_idle_policy.py",
+      "sha256": "3243a7313e602f8c37e188a1f3120c3500a23f06bec11a439a5d77dcafaa2d9a",
+      "installed_normalized_sha256": "3243a7313e602f8c37e188a1f3120c3500a23f06bec11a439a5d77dcafaa2d9a",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1743
+    },
+    {
+      "path": "tests/test_jio_tv_input.py",
+      "sha256": "f64704503277b5112c2141aef9e450d7b7985f6d5aff805e60ee63341838c46c",
+      "installed_normalized_sha256": "f64704503277b5112c2141aef9e450d7b7985f6d5aff805e60ee63341838c46c",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 11859
+    },
+    {
+      "path": "tests/test_jio_tv_input_journal.py",
+      "sha256": "b1547e28379b01628692639c2fd892255428bd8f4f73b3123accac9dca442151",
+      "installed_normalized_sha256": "b6448da4acb16deecf457f6548ab2a12e2ba6ea4fd0c3bf81cb8d6cc9b814eef",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 1
+      },
+      "bytes": 17634
+    },
+    {
+      "path": "tests/test_jio_tv_keypad.py",
+      "sha256": "08490cd77fdbbb82c310405e80cd0b45d9f69f05a2885f306018f65dfd7a8b28",
+      "installed_normalized_sha256": "08490cd77fdbbb82c310405e80cd0b45d9f69f05a2885f306018f65dfd7a8b28",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 4131
+    },
+    {
+      "path": "tests/test_jio_tv_launch_liveness.py",
+      "sha256": "c29b35bfd84032bf4e9e5647c6efa2308ba57297ceb6362616285c38abb99712",
+      "installed_normalized_sha256": "c29b35bfd84032bf4e9e5647c6efa2308ba57297ceb6362616285c38abb99712",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 5946
+    },
+    {
+      "path": "tests/test_jio_tv_launcher.py",
+      "sha256": "8adf0138df9624c4fc745720abb1568d6996d5f0b098e7ed984849efec3f0021",
+      "installed_normalized_sha256": "8adf0138df9624c4fc745720abb1568d6996d5f0b098e7ed984849efec3f0021",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9072
+    },
+    {
+      "path": "tests/test_jio_tv_location.py",
+      "sha256": "d208a3555115e171a721d58ed38587c2c4aa023399de98032e6e3ac4b0eab986",
+      "installed_normalized_sha256": "9845131b5419db3f59f6b3c3d584da0485e2c8f20dd1b522e0717de2ba92beff",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 4
+      },
+      "bytes": 6542
+    },
+    {
+      "path": "tests/test_jio_tv_navigation_dispatch.py",
+      "sha256": "76ba6c93d835c74922feffa9efd2534c593812472f25b6f487b5ce893f7f3dd5",
+      "installed_normalized_sha256": "76ba6c93d835c74922feffa9efd2534c593812472f25b6f487b5ce893f7f3dd5",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9166
+    },
+    {
+      "path": "tests/test_jio_tv_negative_evidence.py",
+      "sha256": "fd6341a6f11ee351c0d69ef31b2a13c3d48794355d05f6ad76a3a44c506b175b",
+      "installed_normalized_sha256": "fd6341a6f11ee351c0d69ef31b2a13c3d48794355d05f6ad76a3a44c506b175b",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9416
+    },
+    {
+      "path": "tests/test_jio_tv_number_entry.py",
+      "sha256": "71c8cf651409e493465c77ea6d44375681a89bea8ba1107c16a6149df3582c68",
+      "installed_normalized_sha256": "96cc6cfb9da45482b1fde18d8dfa86661ad24b6c6be36258dae28e86373b8478",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 5
+      },
+      "bytes": 13918
+    },
+    {
+      "path": "tests/test_jio_tv_number_navigation.py",
+      "sha256": "16b78ee26c147493611bec34e5b031e71b4b3cc243f91e179edbd6e6449618c8",
+      "installed_normalized_sha256": "a18b8ffb4e203b753f03ddcbdd2f4b53d64a47b7b1a605a654b4917ae1190184",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 4
+      },
+      "bytes": 13003
+    },
+    {
+      "path": "tests/test_jio_tv_obs.py",
+      "sha256": "945d1a4a3653e10b79675c7cefe35482999b6a332d3a370f7ffbee972249bcf2",
+      "installed_normalized_sha256": "945d1a4a3653e10b79675c7cefe35482999b6a332d3a370f7ffbee972249bcf2",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13562
+    },
+    {
+      "path": "tests/test_jio_tv_obs_async.py",
+      "sha256": "cbdf9a23690887b821773d05efd036deb9454e4ead40f19b911a139740d7a268",
+      "installed_normalized_sha256": "cbdf9a23690887b821773d05efd036deb9454e4ead40f19b911a139740d7a268",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 6077
+    },
+    {
+      "path": "tests/test_jio_tv_obs_scene_adapter.py",
+      "sha256": "b166c2beebc13d5370b128d9d560c16bd2cc84e498165af2ebf7c3d6c6c4dd2e",
+      "installed_normalized_sha256": "d15e56f2ff5111f93f491943953b17410f93588533dfa157d80884af79543b69",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 2
+      },
+      "bytes": 7867
+    },
+    {
+      "path": "tests/test_jio_tv_observer.py",
+      "sha256": "c78000075e7aa901d1d132a0f67b3cf71400255d85d132aede1ef479c1d61e5f",
+      "installed_normalized_sha256": "f4fe531504cbc9bf9cb75a39605d337798dd0351bf604d875e06bd040ae8562c",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 3
+      },
+      "bytes": 10747
+    },
+    {
+      "path": "tests/test_jio_tv_ocr_process.py",
+      "sha256": "7be878431b1bb8bbfd52dbfceffdf9b14383a8f839868ad04e867f3549acbe35",
+      "installed_normalized_sha256": "7be878431b1bb8bbfd52dbfceffdf9b14383a8f839868ad04e867f3549acbe35",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 15809
+    },
+    {
+      "path": "tests/test_jio_tv_otp_entry.py",
+      "sha256": "d79fbae99c6ad88265fe54a57d2843447049607b129ae0358aa2aeb13eb57610",
+      "installed_normalized_sha256": "d79fbae99c6ad88265fe54a57d2843447049607b129ae0358aa2aeb13eb57610",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13286
+    },
+    {
+      "path": "tests/test_jio_tv_otp_keypad.py",
+      "sha256": "34358fb59ba374ec48298433451213c70f92efee99fdb6c76c7cb16b1d508688",
+      "installed_normalized_sha256": "34358fb59ba374ec48298433451213c70f92efee99fdb6c76c7cb16b1d508688",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 19489
+    },
+    {
+      "path": "tests/test_jio_tv_otp_navigation.py",
+      "sha256": "655be9903da90801dda6a5bb86bb5f00601a069645beb88a98f23a23fd8cf6ef",
+      "installed_normalized_sha256": "655be9903da90801dda6a5bb86bb5f00601a069645beb88a98f23a23fd8cf6ef",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 12858
+    },
+    {
+      "path": "tests/test_jio_tv_otp_outcome.py",
+      "sha256": "d45b23e1cd80aedae0714ca030ea36ff5d3daaff4883ff926200ef5e54f4e83b",
+      "installed_normalized_sha256": "270c2781a083110941928ed61b637a187e6da3f7debcb877f67fc0db2aced679",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 1
+      },
+      "bytes": 16087
+    },
+    {
+      "path": "tests/test_jio_tv_otp_scene_cursor.py",
+      "sha256": "32e242fa8bfcdce3a0ea7d546437df671ea99c38c0b7464eda33cf34840a93ee",
+      "installed_normalized_sha256": "32e242fa8bfcdce3a0ea7d546437df671ea99c38c0b7464eda33cf34840a93ee",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9873
+    },
+    {
+      "path": "tests/test_jio_tv_outer_barrier.py",
+      "sha256": "e34b7aee5c7a01c695798fb3c222541fc28b49fb934dd1b8b6898d85c1efda7e",
+      "installed_normalized_sha256": "e34b7aee5c7a01c695798fb3c222541fc28b49fb934dd1b8b6898d85c1efda7e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9716
+    },
+    {
+      "path": "tests/test_jio_tv_phone.py",
+      "sha256": "9030ffc4b51cbe1a07600451ecf189dd1190c4f066e72d7fe0bc12503f879037",
+      "installed_normalized_sha256": "9030ffc4b51cbe1a07600451ecf189dd1190c4f066e72d7fe0bc12503f879037",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 8670
+    },
+    {
+      "path": "tests/test_jio_tv_phone_evidence.py",
+      "sha256": "b25f7056deedb223f81ff7bcdbb2398fd5b8afca10183d720b9c75edb3c12911",
+      "installed_normalized_sha256": "b25f7056deedb223f81ff7bcdbb2398fd5b8afca10183d720b9c75edb3c12911",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 16122
+    },
+    {
+      "path": "tests/test_jio_tv_phone_evidence_scene.py",
+      "sha256": "f1fdd4a9b14db02f874c47b80bae316467d82ca85702a94fc84f1e58445c3d59",
+      "installed_normalized_sha256": "f1fdd4a9b14db02f874c47b80bae316467d82ca85702a94fc84f1e58445c3d59",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10737
+    },
+    {
+      "path": "tests/test_jio_tv_phone_raw.py",
+      "sha256": "cbd9a17612f132da79026daccaddc5c41c448027d43d6e7f602edbfd388bf730",
+      "installed_normalized_sha256": "cbd9a17612f132da79026daccaddc5c41c448027d43d6e7f602edbfd388bf730",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13708
+    },
+    {
+      "path": "tests/test_jio_tv_phone_raw_process.py",
+      "sha256": "4914b881b768c3e6d0b26ef4c911138b9808396514527c5e6dfa1379f52e14bd",
+      "installed_normalized_sha256": "4914b881b768c3e6d0b26ef4c911138b9808396514527c5e6dfa1379f52e14bd",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 11357
+    },
+    {
+      "path": "tests/test_jio_tv_private_dispatch.py",
+      "sha256": "6ae0fd9dba08f3e162e8a1741237dcaf6c6e0398196252e3500f0e788a97eb82",
+      "installed_normalized_sha256": "6ae0fd9dba08f3e162e8a1741237dcaf6c6e0398196252e3500f0e788a97eb82",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 11984
+    },
+    {
+      "path": "tests/test_jio_tv_request.py",
+      "sha256": "2029b2ff080f801e3d10af2bafb04c53d5ee1454f02b7c6220d91dfeb295336e",
+      "installed_normalized_sha256": "cc1d395c73b6eac9c9ac69606dc88f1dcc4a3e5a1f11d12b4a202bf07984a0af",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 1
+      },
+      "bytes": 15924
+    },
+    {
+      "path": "tests/test_jio_tv_request_commit.py",
+      "sha256": "2e80aa054a19e54962e8972c77fa251834d2a53338a93a0196a305cff640c8a0",
+      "installed_normalized_sha256": "2e80aa054a19e54962e8972c77fa251834d2a53338a93a0196a305cff640c8a0",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7773
+    },
+    {
+      "path": "tests/test_jio_tv_request_evidence.py",
+      "sha256": "56a7e5367315e8ce870ce3fb72391178c40cea306999356d3204d70ccbe0bbc1",
+      "installed_normalized_sha256": "56a7e5367315e8ce870ce3fb72391178c40cea306999356d3204d70ccbe0bbc1",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7059
+    },
+    {
+      "path": "tests/test_jio_tv_request_flow.py",
+      "sha256": "69bc3a3b79b2c6866b24176eff1fb38a925dc53a7142e195bb482a94c22a9493",
+      "installed_normalized_sha256": "69bc3a3b79b2c6866b24176eff1fb38a925dc53a7142e195bb482a94c22a9493",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 14346
+    },
+    {
+      "path": "tests/test_jio_tv_request_handoff.py",
+      "sha256": "f9f50a0880ed53492ce6ca8fce0f036b901f095dd7c291519f826c5fb2bb3c19",
+      "installed_normalized_sha256": "f9f50a0880ed53492ce6ca8fce0f036b901f095dd7c291519f826c5fb2bb3c19",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9045
+    },
+    {
+      "path": "tests/test_jio_tv_request_lineage.py",
+      "sha256": "191f470905d36f98244fefd882193489bceaf7aa809c4fc8a06e899fbbe3adca",
+      "installed_normalized_sha256": "191f470905d36f98244fefd882193489bceaf7aa809c4fc8a06e899fbbe3adca",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 18107
+    },
+    {
+      "path": "tests/test_jio_tv_request_reference.py",
+      "sha256": "15024643adaf298bab93fec59f8fc66accb755992b900729fc0195b19176b7ae",
+      "installed_normalized_sha256": "15024643adaf298bab93fec59f8fc66accb755992b900729fc0195b19176b7ae",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 6962
+    },
+    {
+      "path": "tests/test_jio_tv_resend.py",
+      "sha256": "0f43185d6892076e8b407c59b70345b636356003e004280f70730720046a97bd",
+      "installed_normalized_sha256": "0f43185d6892076e8b407c59b70345b636356003e004280f70730720046a97bd",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10455
+    },
+    {
+      "path": "tests/test_jio_tv_resend_callback.py",
+      "sha256": "66e678159b2e1e9a60b17dfbebf24ec494339f02bc88a626d7213672da17f756",
+      "installed_normalized_sha256": "66e678159b2e1e9a60b17dfbebf24ec494339f02bc88a626d7213672da17f756",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 6603
+    },
+    {
+      "path": "tests/test_jio_tv_resend_handoff.py",
+      "sha256": "587fcc92e2e442cc33d2c28d3e7b7216b60baceca438b539e3837a96d8cac059",
+      "installed_normalized_sha256": "55bf41ab1db4cd2898213ced6143ae2ed52f68f4f9f8a26f311889fcf6a03e3a",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 2
+      },
+      "bytes": 19871
+    },
+    {
+      "path": "tests/test_jio_tv_row_dispatch.py",
+      "sha256": "b5ba4488f6259b20eda6f0e9821649edca5fb7f259bd17971e2f988917e4d064",
+      "installed_normalized_sha256": "b5ba4488f6259b20eda6f0e9821649edca5fb7f259bd17971e2f988917e4d064",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9676
+    },
+    {
+      "path": "tests/test_jio_tv_runtime.py",
+      "sha256": "a7360c797c02a81def37922e6623be2c107f3c6a6a69007d0a2b1fc2f6235710",
+      "installed_normalized_sha256": "a7360c797c02a81def37922e6623be2c107f3c6a6a69007d0a2b1fc2f6235710",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13619
+    },
+    {
+      "path": "tests/test_jio_tv_runtime_failure_boundary.py",
+      "sha256": "62f4e75d0033f647388445655dbf9829a22aca4dbf156ebe0d843498560213ec",
+      "installed_normalized_sha256": "62f4e75d0033f647388445655dbf9829a22aca4dbf156ebe0d843498560213ec",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7772
+    },
+    {
+      "path": "tests/test_jio_tv_scene.py",
+      "sha256": "d3be1283691fb4e7b794d5eceaa27cc0af25acc22299565a7a658b1e18fcbc0d",
+      "installed_normalized_sha256": "a669e9d724fdcba46bc4afb65c2e3c03a547160ed6301d4435177a4d889f5c1f",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 3
+      },
+      "bytes": 9561
+    },
+    {
+      "path": "tests/test_jio_tv_scene_shared_parse.py",
+      "sha256": "cfd58b8c931085cbb65b9bad595747a36b29d26fe4ac770b6a53d03f4721cabb",
+      "installed_normalized_sha256": "cfd58b8c931085cbb65b9bad595747a36b29d26fe4ac770b6a53d03f4721cabb",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 3018
+    },
+    {
+      "path": "tests/test_jio_tv_verified_checkpoint.py",
+      "sha256": "253ab586dcaff75c6820ab12e12a73cfadaf9f8e560bebc99df427f010723b18",
+      "installed_normalized_sha256": "253ab586dcaff75c6820ab12e12a73cfadaf9f8e560bebc99df427f010723b18",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13493
+    },
+    {
+      "path": "tests/test_jio_tv_verify.py",
+      "sha256": "644a95f648451b5fc82b9d060011acb4bf216cfa36e4e2b0b7485ec491dda8a5",
+      "installed_normalized_sha256": "0ec55150c547f400748ce478172cab370ed02837a53c63752c0615f4e037ed83",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 1
+      },
+      "bytes": 16217
+    },
+    {
+      "path": "tests/test_jio_tv_verify_flow.py",
+      "sha256": "cd0cdce874e67e022a8208e018d3c908962da290b25f058a4d881cdb3c7006ab",
+      "installed_normalized_sha256": "cd0cdce874e67e022a8208e018d3c908962da290b25f058a4d881cdb3c7006ab",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 18540
+    },
+    {
+      "path": "tests/test_jio_tv_verify_reference.py",
+      "sha256": "8667e28ca322f91df345631d1608d557e5637b217e66be0b96b3eeb82c318544",
+      "installed_normalized_sha256": "8667e28ca322f91df345631d1608d557e5637b217e66be0b96b3eeb82c318544",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9542
+    },
+    {
+      "path": "tests/test_jio_uniform_three_second_prelaunch.py",
+      "sha256": "2024c95bd7b3ffbe60cca402b2bed805ad4d0713de3adada6dc8181f2d91191c",
+      "installed_normalized_sha256": "2024c95bd7b3ffbe60cca402b2bed805ad4d0713de3adada6dc8181f2d91191c",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 11987
+    },
+    {
+      "path": "tests/test_jio_web_api.py",
+      "sha256": "45ed461e2366482a850c184e9bccf02b438228f202caa46b5ab464ca70fe4bc5",
+      "installed_normalized_sha256": "9521aeffc803c125e1b53d09e183036ee28ae814c8b24486d6f9ab58eac20dc1",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 10
+      },
+      "bytes": 40004
+    },
+    {
+      "path": "tests/test_jio_web_login.py",
+      "sha256": "cae6b95cf8ebc7cb377275a2105c13c7cdd0f23572993f48dd70125fe241fad0",
+      "installed_normalized_sha256": "2ef8e79320b96230cab91496205ef81ee05f743ad627ac8f84e6b274e1ef2e59",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 52
+      },
+      "bytes": 21247
+    },
+    {
+      "path": "tests/test_jio_web_recovery_visibility.py",
+      "sha256": "306e3a16d19d39dde3e77a7fd614295e4bf67bc8c304ccd5ae0ba3b614e61f5e",
+      "installed_normalized_sha256": "4804c1e8f303a58ca7d47442221d449f74764f12dbd545d417f3a7ae2cae28da",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 2
+      },
+      "bytes": 2456
+    },
+    {
+      "path": "tests/test_jio_web_smoke.py",
+      "sha256": "336f0bf0145c92d9638dc1e13b7d3b747353739969e4b08b7d4ba970d43e46fe",
+      "installed_normalized_sha256": "fbdfce5a9d68dcac5c6365b78d6f8087d8f47223aecc1dc7e7b490dc9808ab36",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 2
+      },
+      "bytes": 8422
+    },
+    {
+      "path": "tests/test_jio_zee5_post_open.py",
+      "sha256": "1fe64204d4e1ecea9b31e9e91ceb4656dbf191bae1a0e66f369091a34e32e007",
+      "installed_normalized_sha256": "1fe64204d4e1ecea9b31e9e91ceb4656dbf191bae1a0e66f369091a34e32e007",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 2569
+    },
+    {
+      "path": "tests/test_routine_jio_logging.py",
+      "sha256": "5ddbcd8cd263fb40736b73e0318bef212791233bd52ef9807550b76225771fc8",
+      "installed_normalized_sha256": "5ddbcd8cd263fb40736b73e0318bef212791233bd52ef9807550b76225771fc8",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 2482
+    },
+    {
+      "path": "utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "installed_normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 0
+    },
+    {
+      "path": "utils/admin_notify.py",
+      "sha256": "27c94f6e159c9c537e2670e7cce31f761a7c78ad7a14fbcca5de56446b998b95",
+      "installed_normalized_sha256": "27c94f6e159c9c537e2670e7cce31f761a7c78ad7a14fbcca5de56446b998b95",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 12495
+    },
+    {
+      "path": "utils/assisted_access.py",
+      "sha256": "699f75d2f63dcbba21567f4e7e7158efbde6267bd5a569a7ea40a99df20f6687",
+      "installed_normalized_sha256": "699f75d2f63dcbba21567f4e7e7158efbde6267bd5a569a7ea40a99df20f6687",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 3307
+    },
+    {
+      "path": "utils/auto_promo.py",
+      "sha256": "16f6d7daa88ced08baee31d3ff8ac9540ea42c40775af481e41ffe0419e0e91c",
+      "installed_normalized_sha256": "16f6d7daa88ced08baee31d3ff8ac9540ea42c40775af481e41ffe0419e0e91c",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 8557
+    },
+    {
+      "path": "utils/backup.py",
+      "sha256": "61c6b6b28f80beae9170f2be9d46dd7bcc70ece561b27e52e5fc011af6c923ed",
+      "installed_normalized_sha256": "61c6b6b28f80beae9170f2be9d46dd7bcc70ece561b27e52e5fc011af6c923ed",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 20136
+    },
+    {
+      "path": "utils/binance_api.py",
+      "sha256": "3f24c00243027b5f531d4bad163f781b3c5715b32f2a24cf50d49e17c969ffb6",
+      "installed_normalized_sha256": "3f24c00243027b5f531d4bad163f781b3c5715b32f2a24cf50d49e17c969ffb6",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 8724
+    },
+    {
+      "path": "utils/bsc_chain_scanner.py",
+      "sha256": "6bd27bfa114291f251bec00210193ed308f400857803aaba2aeb1241bab937d7",
+      "installed_normalized_sha256": "6bd27bfa114291f251bec00210193ed308f400857803aaba2aeb1241bab937d7",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 8221
+    },
+    {
+      "path": "utils/business_metrics.py",
+      "sha256": "0b9051272f86bd75f08b3b04cfaabdf9f00183d6245e2c5396b7d7dafa373940",
+      "installed_normalized_sha256": "0b9051272f86bd75f08b3b04cfaabdf9f00183d6245e2c5396b7d7dafa373940",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 6389
+    },
+    {
+      "path": "utils/channel_offer.py",
+      "sha256": "daf52321631b664ae79982643ec84699fe3b38fdd5967a27b0fd22f0323bf272",
+      "installed_normalized_sha256": "daf52321631b664ae79982643ec84699fe3b38fdd5967a27b0fd22f0323bf272",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1283
+    },
+    {
+      "path": "utils/commerce.py",
+      "sha256": "5811b7812486a71ad86a286539e2855d669641bfd92227162a1a203871570e9e",
+      "installed_normalized_sha256": "5811b7812486a71ad86a286539e2855d669641bfd92227162a1a203871570e9e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 39496
+    },
+    {
+      "path": "utils/crypto_assets.py",
+      "sha256": "946b932b2fbb008c38ef5fd1fad95c25c90129fd36c6f61e007471a18b8fc87d",
+      "installed_normalized_sha256": "946b932b2fbb008c38ef5fd1fad95c25c90129fd36c6f61e007471a18b8fc87d",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 4508
+    },
+    {
+      "path": "utils/crypto_checkout.py",
+      "sha256": "7c55584d374b8f1d7ae201cb95c7e4b04b9efa36df82d487ba69dd79a3947edd",
+      "installed_normalized_sha256": "7c55584d374b8f1d7ae201cb95c7e4b04b9efa36df82d487ba69dd79a3947edd",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10805
+    },
+    {
+      "path": "utils/decorators.py",
+      "sha256": "eb7ac83a426754ff3dad511f587ff5cc9b28977c6c99cf8045a2e673c70a7020",
+      "installed_normalized_sha256": "eb7ac83a426754ff3dad511f587ff5cc9b28977c6c99cf8045a2e673c70a7020",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 23738
+    },
+    {
+      "path": "utils/delivery.py",
+      "sha256": "304d8641b0680ed32305c286def206d60ba6fee567e92329db4adfe2e0fd6ffc",
+      "installed_normalized_sha256": "304d8641b0680ed32305c286def206d60ba6fee567e92329db4adfe2e0fd6ffc",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 136153
+    },
+    {
+      "path": "utils/error_log.py",
+      "sha256": "1e06792c237428b7a124631029b3627e65a84ea8162e4b40a5b1490fa82d15bc",
+      "installed_normalized_sha256": "1e06792c237428b7a124631029b3627e65a84ea8162e4b40a5b1490fa82d15bc",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1411
+    },
+    {
+      "path": "utils/force_join.py",
+      "sha256": "71f8959563f0d19cd633ff7a2022f92572a19edc18500738bfec5ce6f786157b",
+      "installed_normalized_sha256": "71f8959563f0d19cd633ff7a2022f92572a19edc18500738bfec5ce6f786157b",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 8512
+    },
+    {
+      "path": "utils/fraud.py",
+      "sha256": "60192d2884bc3fd93f2e3109f14aadc210a80f6884789598ee4c3d5ac84d1be0",
+      "installed_normalized_sha256": "60192d2884bc3fd93f2e3109f14aadc210a80f6884789598ee4c3d5ac84d1be0",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7108
+    },
+    {
+      "path": "utils/health_check.py",
+      "sha256": "cbb4f1c80e054c4e42c8ec52d86b3af4a185eef8084746873ab803d2c6441bee",
+      "installed_normalized_sha256": "cbb4f1c80e054c4e42c8ec52d86b3af4a185eef8084746873ab803d2c6441bee",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10466
+    },
+    {
+      "path": "utils/helpers.py",
+      "sha256": "c87710550bcd1c26e790d6b6cd24ffb2ca022e09777f96d1fc8ab09cfce62ccc",
+      "installed_normalized_sha256": "b592e8e0e02be62c5b7fe5d604064889fc1572788bb491d10f2d3d475d1854ab",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "order_fixture_aliases": 1
+      },
+      "bytes": 32091
+    },
+    {
+      "path": "utils/jio_customer_controls.py",
+      "sha256": "2de5b99c7c75c397725b508580186530f54ed9f4d9b41a5eeaf6aebb7712325d",
+      "installed_normalized_sha256": "2de5b99c7c75c397725b508580186530f54ed9f4d9b41a5eeaf6aebb7712325d",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10827
+    },
+    {
+      "path": "utils/jio_delivery.py",
+      "sha256": "4ae67ae42e85fb971212bdfc1e01eff66058485f15825e667723cb0652c5649b",
+      "installed_normalized_sha256": "4ae67ae42e85fb971212bdfc1e01eff66058485f15825e667723cb0652c5649b",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 2218
+    },
+    {
+      "path": "utils/jio_number_mode.py",
+      "sha256": "141da7d1dd9fab51213903d25b9db2e6656de25ad1f95bd590bb98f7ab6b8119",
+      "installed_normalized_sha256": "141da7d1dd9fab51213903d25b9db2e6656de25ad1f95bd590bb98f7ab6b8119",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 930
+    },
+    {
+      "path": "utils/jio_order_display.py",
+      "sha256": "2a36ea94cde78d25d20341f019b7a86e0aaf5dcdb3d698e42214463e422f7c5a",
+      "installed_normalized_sha256": "2a36ea94cde78d25d20341f019b7a86e0aaf5dcdb3d698e42214463e422f7c5a",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 3975
+    },
+    {
+      "path": "utils/jio_owner_login.py",
+      "sha256": "d4e74d9ff012182aa38ce2d519893ed2b0fa1a40cf8ef26bf3da206f23781bb7",
+      "installed_normalized_sha256": "d4e74d9ff012182aa38ce2d519893ed2b0fa1a40cf8ef26bf3da206f23781bb7",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 5984
+    },
+    {
+      "path": "utils/jio_paid_notice.py",
+      "sha256": "bbdca3a9dfcb9351685c66238d6a53053d4c18e4a4a345571501596dd6935da5",
+      "installed_normalized_sha256": "bbdca3a9dfcb9351685c66238d6a53053d4c18e4a4a345571501596dd6935da5",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10000
+    },
+    {
+      "path": "utils/jobs.py",
+      "sha256": "7b234a4c1bc61a41e1c2f857faa3c6cfbf1c23eca715c7e32e335b4698f7ac99",
+      "installed_normalized_sha256": "7b234a4c1bc61a41e1c2f857faa3c6cfbf1c23eca715c7e32e335b4698f7ac99",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 62377
+    },
+    {
+      "path": "utils/keyboards.py",
+      "sha256": "ebad450366aeb01ee3eef412dcd0d70677945d26a75c720b151252cf6a58918e",
+      "installed_normalized_sha256": "ebad450366aeb01ee3eef412dcd0d70677945d26a75c720b151252cf6a58918e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 33193
+    },
+    {
+      "path": "utils/notifications.py",
+      "sha256": "cbd1b3ae349bd7c9af706ca805a1f7e96357ba869ecb15cbc5de444f59829d05",
+      "installed_normalized_sha256": "cbd1b3ae349bd7c9af706ca805a1f7e96357ba869ecb15cbc5de444f59829d05",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 23263
+    },
+    {
+      "path": "utils/payment_scanner.py",
+      "sha256": "8ae9b8775dec48d7fe5e6df2322503679d8c9e6a301057831e9ce525facc0812",
+      "installed_normalized_sha256": "8ae9b8775dec48d7fe5e6df2322503679d8c9e6a301057831e9ce525facc0812",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 43222
+    },
+    {
+      "path": "utils/prmaster_contract.py",
+      "sha256": "0add96363cbadebdc185835ea0aab37727f6680a0fccda3412cb981ca3beb3a1",
+      "installed_normalized_sha256": "0add96363cbadebdc185835ea0aab37727f6680a0fccda3412cb981ca3beb3a1",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 20027
+    },
+    {
+      "path": "utils/razorpay.py",
+      "sha256": "b4c148d483c9ef24c571db78ab0be86cc7d074454a32c9f31f23f6c85f1ad2aa",
+      "installed_normalized_sha256": "b4c148d483c9ef24c571db78ab0be86cc7d074454a32c9f31f23f6c85f1ad2aa",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 33073
+    },
+    {
+      "path": "utils/referrals.py",
+      "sha256": "2140c9f7d795e948aec5722b774eb737703abb5ee83cdff10c0b60eeab0523f6",
+      "installed_normalized_sha256": "2140c9f7d795e948aec5722b774eb737703abb5ee83cdff10c0b60eeab0523f6",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 11968
+    },
+    {
+      "path": "utils/staff_monitoring.py",
+      "sha256": "7c4dc28763fa7e68fb08158f59e0a68d80e637bd446dab2dc9b29e4636e666d9",
+      "installed_normalized_sha256": "7c4dc28763fa7e68fb08158f59e0a68d80e637bd446dab2dc9b29e4636e666d9",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10839
+    },
+    {
+      "path": "utils/staff_workflow.py",
+      "sha256": "dd883145a4d4477c7cb486bd9079303e5e3cd9a96f9b63a5e2822520d0737b2e",
+      "installed_normalized_sha256": "dd883145a4d4477c7cb486bd9079303e5e3cd9a96f9b63a5e2822520d0737b2e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 11626
+    },
+    {
+      "path": "utils/stock_history.py",
+      "sha256": "40e3cbe2a7ad83491c62bba435f2d8d09c2a55ebbe1149a9c378e341a981916f",
+      "installed_normalized_sha256": "40e3cbe2a7ad83491c62bba435f2d8d09c2a55ebbe1149a9c378e341a981916f",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 2123
+    },
+    {
+      "path": "utils/supplier_adapter_cupponhub.py",
+      "sha256": "2e6b27008726eb17eb59062c36bbf675436f5998aaf259837ab80e26449063c9",
+      "installed_normalized_sha256": "2e6b27008726eb17eb59062c36bbf675436f5998aaf259837ab80e26449063c9",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9472
+    },
+    {
+      "path": "utils/supplier_adapter_ggsoma.py",
+      "sha256": "24638c9809321d6de6cfd385bedce95c0d137663f36cb5cd38739d15bb94e835",
+      "installed_normalized_sha256": "24638c9809321d6de6cfd385bedce95c0d137663f36cb5cd38739d15bb94e835",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 18121
+    },
+    {
+      "path": "utils/supplier_adapter_stocklara.py",
+      "sha256": "96404862836c3ebebd3b5b2d7e5a90d424cf625f7e889d353b4d909672c25bed",
+      "installed_normalized_sha256": "96404862836c3ebebd3b5b2d7e5a90d424cf625f7e889d353b4d909672c25bed",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7732
+    },
+    {
+      "path": "utils/supplier_adapters_b.py",
+      "sha256": "045dc0b4c56a2c6696014e54790f54a9d2203d7840d8b0b666b93c3b990e69be",
+      "installed_normalized_sha256": "045dc0b4c56a2c6696014e54790f54a9d2203d7840d8b0b666b93c3b990e69be",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 30565
+    },
+    {
+      "path": "utils/supplier_adapters_pending.py",
+      "sha256": "97bcf184975471cc876654ff65147e33d4e9c5d14edc05fc5de9583b56d21c8f",
+      "installed_normalized_sha256": "97bcf184975471cc876654ff65147e33d4e9c5d14edc05fc5de9583b56d21c8f",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1699
+    },
+    {
+      "path": "utils/supplier_clients.py",
+      "sha256": "e1edc881289903bb742d88e53f3759da20f688db8aa615e61d4bf1979b869833",
+      "installed_normalized_sha256": "e1edc881289903bb742d88e53f3759da20f688db8aa615e61d4bf1979b869833",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 38889
+    },
+    {
+      "path": "utils/supplier_freshness.py",
+      "sha256": "5967b589062b497ea7117476710cb760b459a4244dfe18ac4268bbb3fcbfc53c",
+      "installed_normalized_sha256": "5967b589062b497ea7117476710cb760b459a4244dfe18ac4268bbb3fcbfc53c",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7791
+    },
+    {
+      "path": "utils/supplier_fulfillment.py",
+      "sha256": "a1f99b70ed791d27487b2d249591b6aa63301a13b692a91696517091b512467c",
+      "installed_normalized_sha256": "a1f99b70ed791d27487b2d249591b6aa63301a13b692a91696517091b512467c",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 66559
+    },
+    {
+      "path": "utils/supplier_log_safety.py",
+      "sha256": "effeb037e89871bc4ae8e550a1cb54fe2802e5eca088491fbebda75ac23b3a55",
+      "installed_normalized_sha256": "effeb037e89871bc4ae8e550a1cb54fe2802e5eca088491fbebda75ac23b3a55",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1322
+    },
+    {
+      "path": "utils/supplier_metadata.py",
+      "sha256": "3bf039b3bb200c297de2020860a8378c0fc5cd0c6a4c133f4ca37bbc72fdfc90",
+      "installed_normalized_sha256": "3bf039b3bb200c297de2020860a8378c0fc5cd0c6a4c133f4ca37bbc72fdfc90",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9269
+    },
+    {
+      "path": "utils/supplier_registry.py",
+      "sha256": "ece46950345e7b7e5024099209c8ec2f44180a1f281ca0770338132607f47474",
+      "installed_normalized_sha256": "ece46950345e7b7e5024099209c8ec2f44180a1f281ca0770338132607f47474",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 3566
+    },
+    {
+      "path": "utils/supplier_routing.py",
+      "sha256": "2daa1b9c4e51ec0f937fba056e1a7af4463834fb62f713b3b5d3a8298bcbd458",
+      "installed_normalized_sha256": "2daa1b9c4e51ec0f937fba056e1a7af4463834fb62f713b3b5d3a8298bcbd458",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 38913
+    },
+    {
+      "path": "utils/supplier_search_filters.py",
+      "sha256": "6e4e309e0e1c8f7dca24d1a5688c9f244c1864e050aa1fad6d262df59c1c6d06",
+      "installed_normalized_sha256": "6e4e309e0e1c8f7dca24d1a5688c9f244c1864e050aa1fad6d262df59c1c6d06",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 3457
+    },
+    {
+      "path": "utils/suppliers.py",
+      "sha256": "fa72f6c0df84acfe0a009f4e9461128b87bae70169625e40e8c2ceed0aa08b39",
+      "installed_normalized_sha256": "fa72f6c0df84acfe0a009f4e9461128b87bae70169625e40e8c2ceed0aa08b39",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 66930
+    },
+    {
+      "path": "utils/telegram_accounts.py",
+      "sha256": "e378e4eff54c5517b99aa6279d896347eed85a5986a2e44df9dd54229eefc72c",
+      "installed_normalized_sha256": "4be50d6f41c5ed6defec84a1c3965b9ac6676df216e61a71ae9fa136fc0fd123",
+      "exact_normalized_source": false,
+      "fixture_anonymization": {
+        "phone_fixture_aliases": 1
+      },
+      "bytes": 16042
+    },
+    {
+      "path": "utils/text_limits.py",
+      "sha256": "d3ed29d3ea58d190ad5f1c007c42c91c8352dd3a296e0a9e57291baa5d17448c",
+      "installed_normalized_sha256": "d3ed29d3ea58d190ad5f1c007c42c91c8352dd3a296e0a9e57291baa5d17448c",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1881
+    },
+    {
+      "path": "utils/upi.py",
+      "sha256": "f27e419711b0f70b6b13292578bb5d96fa560e7a9aea557037a41940befe323c",
+      "installed_normalized_sha256": "f27e419711b0f70b6b13292578bb5d96fa560e7a9aea557037a41940befe323c",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 14380
+    },
+    {
+      "path": "utils/user_identity.py",
+      "sha256": "544d8044bf26ddd51dd4892226154f7ec186b2a458c8dc4a12bb7583f3192667",
+      "installed_normalized_sha256": "544d8044bf26ddd51dd4892226154f7ec186b2a458c8dc4a12bb7583f3192667",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 2847
+    },
+    {
+      "path": "utils/vip.py",
+      "sha256": "22dfecd1c6e7ece9e0d206eddde49b8e7ac424b4c05f3bd893856121d78f83ea",
+      "installed_normalized_sha256": "22dfecd1c6e7ece9e0d206eddde49b8e7ac424b4c05f3bd893856121d78f83ea",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 2225
+    },
+    {
+      "path": "utils/youtube_family.py",
+      "sha256": "a4f6a9e537694313685a0c4d938f720e14ab61642c3de609492d51d03b522be9",
+      "installed_normalized_sha256": "a4f6a9e537694313685a0c4d938f720e14ab61642c3de609492d51d03b522be9",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9386
+    },
+    {
+      "path": "workers/__init__.py",
+      "sha256": "a039ec730469e78b90cfa2f8e7238374a613f70fb0739773ae315bab1a74478b",
+      "installed_normalized_sha256": "a039ec730469e78b90cfa2f8e7238374a613f70fb0739773ae315bab1a74478b",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 70
+    },
+    {
+      "path": "workers/jio_app_focus.py",
+      "sha256": "f17b3e47838963e63898b88faf10f5f9788ff97f49592f91edb3b7b43afd4341",
+      "installed_normalized_sha256": "f17b3e47838963e63898b88faf10f5f9788ff97f49592f91edb3b7b43afd4341",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 18723
+    },
+    {
+      "path": "workers/jio_app_focus_broker.py",
+      "sha256": "dba17d19d565d598aa4f9b21e47a8fd8c50144900ff497deddb6a65de08b8839",
+      "installed_normalized_sha256": "dba17d19d565d598aa4f9b21e47a8fd8c50144900ff497deddb6a65de08b8839",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 14381
+    },
+    {
+      "path": "workers/jio_app_focus_broker_client.py",
+      "sha256": "029afd6f30919f38365c144e52b63217072b6542b5268ce55287fe8fbc627d49",
+      "installed_normalized_sha256": "029afd6f30919f38365c144e52b63217072b6542b5268ce55287fe8fbc627d49",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 26411
+    },
+    {
+      "path": "workers/jio_app_focus_decode.py",
+      "sha256": "340fc3faae0231bd2dddc0c3e9f57921643b010d0ddf999bc89a11828673382e",
+      "installed_normalized_sha256": "340fc3faae0231bd2dddc0c3e9f57921643b010d0ddf999bc89a11828673382e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 14938
+    },
+    {
+      "path": "workers/jio_app_focus_launcher.py",
+      "sha256": "57c7703ad275f825032c696cb04c7d80cc73d639567b85f24612262c427871e8",
+      "installed_normalized_sha256": "57c7703ad275f825032c696cb04c7d80cc73d639567b85f24612262c427871e8",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10647
+    },
+    {
+      "path": "workers/jio_app_focus_obs.py",
+      "sha256": "d761281bcf6a69329c7e5adb654d840bd34eed89380901839343b220a6008df8",
+      "installed_normalized_sha256": "d761281bcf6a69329c7e5adb654d840bd34eed89380901839343b220a6008df8",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7493
+    },
+    {
+      "path": "workers/jio_app_focus_runtime.py",
+      "sha256": "74f82e7f1548fdfe3ef2331fd8dc996777db00ce20329f68a255e68a7c5fa6ea",
+      "installed_normalized_sha256": "74f82e7f1548fdfe3ef2331fd8dc996777db00ce20329f68a255e68a7c5fa6ea",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 25375
+    },
+    {
+      "path": "workers/jio_experimental_speed.py",
+      "sha256": "7ae5d6046ddd4003a6eb72eeb0e90d2bdec7f61e55ec0c3c11c7d5724f361f9e",
+      "installed_normalized_sha256": "7ae5d6046ddd4003a6eb72eeb0e90d2bdec7f61e55ec0c3c11c7d5724f361f9e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 12329
+    },
+    {
+      "path": "workers/jio_obs_order_reset.py",
+      "sha256": "b4cae37c005dbf92aa35918fb2366863a8766780b89b3b8a35236a925e44d1ab",
+      "installed_normalized_sha256": "b4cae37c005dbf92aa35918fb2366863a8766780b89b3b8a35236a925e44d1ab",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 27963
+    },
+    {
+      "path": "workers/jio_otp_outcome_policy.py",
+      "sha256": "0e6d3b0568a498a0a556051043d226d6071d7cc5264fd1918e60468e96012710",
+      "installed_normalized_sha256": "0e6d3b0568a498a0a556051043d226d6071d7cc5264fd1918e60468e96012710",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9565
+    },
+    {
+      "path": "workers/jio_owner_login.py",
+      "sha256": "af6ecd588da77de23b8592ceca69a2c3b04ad2f41fe2db6c69b7f4669a0ffa0e",
+      "installed_normalized_sha256": "af6ecd588da77de23b8592ceca69a2c3b04ad2f41fe2db6c69b7f4669a0ffa0e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 6145
+    },
+    {
+      "path": "workers/jio_phone_wake.py",
+      "sha256": "a2793f4dea264365879c6877b3e6af3cffd386f401c1057385c6632893b86fb8",
+      "installed_normalized_sha256": "a2793f4dea264365879c6877b3e6af3cffd386f401c1057385c6632893b86fb8",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 5529
+    },
+    {
+      "path": "workers/jio_stb_worker.py",
+      "sha256": "93d37dec090a6358ec414dfc2d0ad281a61b070999826c9154b844ff86dfb8fc",
+      "installed_normalized_sha256": "93d37dec090a6358ec414dfc2d0ad281a61b070999826c9154b844ff86dfb8fc",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 341934
+    },
+    {
+      "path": "workers/jio_tv_activation_binding.py",
+      "sha256": "6eaa7743a4cb617429a922fb3322893ec0ec07eec5af24fed912ae5f0fa1a0ba",
+      "installed_normalized_sha256": "6eaa7743a4cb617429a922fb3322893ec0ec07eec5af24fed912ae5f0fa1a0ba",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13142
+    },
+    {
+      "path": "workers/jio_tv_activation_disposition.py",
+      "sha256": "fedd479c13cdb40c641f35c971ba8909d983c5f2d349d5ec1ff19134d057a614",
+      "installed_normalized_sha256": "fedd479c13cdb40c641f35c971ba8909d983c5f2d349d5ec1ff19134d057a614",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 15348
+    },
+    {
+      "path": "workers/jio_tv_activation_executor.py",
+      "sha256": "aa7f6168489bb33b9ea99f8195db445de0d40346fa27765d9fdf9557737ddfdf",
+      "installed_normalized_sha256": "aa7f6168489bb33b9ea99f8195db445de0d40346fa27765d9fdf9557737ddfdf",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 27043
+    },
+    {
+      "path": "workers/jio_tv_activation_flow.py",
+      "sha256": "eb8006d58ec17941ca4ada497eb20100e3ad6df1d8f093f80289c0eeb22e7c51",
+      "installed_normalized_sha256": "eb8006d58ec17941ca4ada497eb20100e3ad6df1d8f093f80289c0eeb22e7c51",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 18512
+    },
+    {
+      "path": "workers/jio_tv_activation_guard_read.py",
+      "sha256": "5553ee85d5bdac4c811d0b9f9c7de01692ff6913d785ccf36619ef614538698f",
+      "installed_normalized_sha256": "5553ee85d5bdac4c811d0b9f9c7de01692ff6913d785ccf36619ef614538698f",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 8580
+    },
+    {
+      "path": "workers/jio_tv_activation_intent.py",
+      "sha256": "7c4235fa59724fb4da326eeca0ff66b04d7f3c4b2e60abd0b66f81d4b25a3c54",
+      "installed_normalized_sha256": "7c4235fa59724fb4da326eeca0ff66b04d7f3c4b2e60abd0b66f81d4b25a3c54",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13097
+    },
+    {
+      "path": "workers/jio_tv_activation_open.py",
+      "sha256": "6499f29d823b1b7b981aa83338d10e06a6ea4864562b83bc735b342220161671",
+      "installed_normalized_sha256": "6499f29d823b1b7b981aa83338d10e06a6ea4864562b83bc735b342220161671",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 33012
+    },
+    {
+      "path": "workers/jio_tv_app_observation.py",
+      "sha256": "127131e191162226a4cd564d3aac44928fb11d4e6e83cc920b93b91fc180ae17",
+      "installed_normalized_sha256": "127131e191162226a4cd564d3aac44928fb11d4e6e83cc920b93b91fc180ae17",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 2395
+    },
+    {
+      "path": "workers/jio_tv_app_proof.py",
+      "sha256": "a4f818956cd455903428e9c1e07ec6687de1be5c9f9186e21c0fbd00e50cea68",
+      "installed_normalized_sha256": "a4f818956cd455903428e9c1e07ec6687de1be5c9f9186e21c0fbd00e50cea68",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10234
+    },
+    {
+      "path": "workers/jio_tv_apps_checkpoint.py",
+      "sha256": "41e3ef3f7322dac453e0fb3b7cbce3c43150b588a686cf33e9f884735cd20776",
+      "installed_normalized_sha256": "41e3ef3f7322dac453e0fb3b7cbce3c43150b588a686cf33e9f884735cd20776",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13133
+    },
+    {
+      "path": "workers/jio_tv_apps_decoder.py",
+      "sha256": "a783a5ae11a41608203361c915f99269ce93d86f6b3196362a8faec5b977e6dc",
+      "installed_normalized_sha256": "a783a5ae11a41608203361c915f99269ce93d86f6b3196362a8faec5b977e6dc",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10472
+    },
+    {
+      "path": "workers/jio_tv_apps_return.py",
+      "sha256": "c2d158a474354383f8360c6946d413f512d7dc3dd2ca004e507d8844a4169b4e",
+      "installed_normalized_sha256": "c2d158a474354383f8360c6946d413f512d7dc3dd2ca004e507d8844a4169b4e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 8949
+    },
+    {
+      "path": "workers/jio_tv_async_owner.py",
+      "sha256": "22bfee3d703ab60e5cb50a7bc3dfeeabf565711300bef114fe74a4c5b53ddf7f",
+      "installed_normalized_sha256": "22bfee3d703ab60e5cb50a7bc3dfeeabf565711300bef114fe74a4c5b53ddf7f",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9778
+    },
+    {
+      "path": "workers/jio_tv_builtin_foreground.py",
+      "sha256": "b5d54aca2966eae6c40d4e56a2287afd482268a1a33f3255eb0624d7c7925ceb",
+      "installed_normalized_sha256": "b5d54aca2966eae6c40d4e56a2287afd482268a1a33f3255eb0624d7c7925ceb",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1303
+    },
+    {
+      "path": "workers/jio_tv_compact_visual.py",
+      "sha256": "7ef4b720aefa8ed39997034e75bc5dd1982855989fd07e95a66df58ce9601146",
+      "installed_normalized_sha256": "7ef4b720aefa8ed39997034e75bc5dd1982855989fd07e95a66df58ce9601146",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 20994
+    },
+    {
+      "path": "workers/jio_tv_existing_activation.py",
+      "sha256": "653f1bdc59c0039afa553d2faab1531d32f0291ab358a9aa6b944680f72d2594",
+      "installed_normalized_sha256": "653f1bdc59c0039afa553d2faab1531d32f0291ab358a9aa6b944680f72d2594",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9151
+    },
+    {
+      "path": "workers/jio_tv_framed_phone.py",
+      "sha256": "1c2035a695df204743d4049d397d25981e531baf8997fbc919e2acb8d7c2cbd8",
+      "installed_normalized_sha256": "1c2035a695df204743d4049d397d25981e531baf8997fbc919e2acb8d7c2cbd8",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 8119
+    },
+    {
+      "path": "workers/jio_tv_freshness.py",
+      "sha256": "69b2a83cabba3d2dada854b02ae9b28085eb867e58ed3ecdaea57011557677cf",
+      "installed_normalized_sha256": "69b2a83cabba3d2dada854b02ae9b28085eb867e58ed3ecdaea57011557677cf",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 5345
+    },
+    {
+      "path": "workers/jio_tv_gallery_pixels.py",
+      "sha256": "5721d8d818579c2270121041ac550ffde8e88848d2f4f0a52c5f825e4ee71d28",
+      "installed_normalized_sha256": "5721d8d818579c2270121041ac550ffde8e88848d2f4f0a52c5f825e4ee71d28",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7672
+    },
+    {
+      "path": "workers/jio_tv_guard_read.py",
+      "sha256": "9f047638438753ec8c1f5fb9e057041c398e9408834d859e9e9ac7a1cba61fc8",
+      "installed_normalized_sha256": "9f047638438753ec8c1f5fb9e057041c398e9408834d859e9e9ac7a1cba61fc8",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 3939
+    },
+    {
+      "path": "workers/jio_tv_host_snapshot.py",
+      "sha256": "b65d2d0b68c9a5434925da07a753316409a1d477616a2c5108abdbba5c22df9e",
+      "installed_normalized_sha256": "b65d2d0b68c9a5434925da07a753316409a1d477616a2c5108abdbba5c22df9e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10218
+    },
+    {
+      "path": "workers/jio_tv_idle_cleanup.py",
+      "sha256": "ad2bed30579c257f99413f265f81ca8524f60a31dd37d4e0ec712fc1e2b601b5",
+      "installed_normalized_sha256": "ad2bed30579c257f99413f265f81ca8524f60a31dd37d4e0ec712fc1e2b601b5",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 31576
+    },
+    {
+      "path": "workers/jio_tv_ime_state.py",
+      "sha256": "addcf1c600ff3fb1f3f867cdc6880245f5997fd481ccdcca474529d145b8802b",
+      "installed_normalized_sha256": "addcf1c600ff3fb1f3f867cdc6880245f5997fd481ccdcca474529d145b8802b",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 5633
+    },
+    {
+      "path": "workers/jio_tv_ime_window.py",
+      "sha256": "c0d60c0bb9842856d5223c5bc938c85e5ab10f398c4d6259b13bccaac16cf0e5",
+      "installed_normalized_sha256": "c0d60c0bb9842856d5223c5bc938c85e5ab10f398c4d6259b13bccaac16cf0e5",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 4019
+    },
+    {
+      "path": "workers/jio_tv_input.py",
+      "sha256": "e98ebb4899ed9702102eba628ee26d99c88604bbdf9bbf4aaf8c938724261bcf",
+      "installed_normalized_sha256": "e98ebb4899ed9702102eba628ee26d99c88604bbdf9bbf4aaf8c938724261bcf",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 16220
+    },
+    {
+      "path": "workers/jio_tv_input_journal.py",
+      "sha256": "297c1f7c7791918c6262ec3c0970d65c163a707bbf713d5768fc1d3d0ae11e0c",
+      "installed_normalized_sha256": "297c1f7c7791918c6262ec3c0970d65c163a707bbf713d5768fc1d3d0ae11e0c",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 46860
+    },
+    {
+      "path": "workers/jio_tv_inspection.py",
+      "sha256": "329e6e1ecb373fbd27423bf3a441512b4c72334102c0d0f187157b86ca2b560f",
+      "installed_normalized_sha256": "329e6e1ecb373fbd27423bf3a441512b4c72334102c0d0f187157b86ca2b560f",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 15651
+    },
+    {
+      "path": "workers/jio_tv_inspection_disposition.py",
+      "sha256": "dbdc60b8246af294d47c94ba3ae3fa2718f8647476bb683edc738a70b6dcfc4a",
+      "installed_normalized_sha256": "dbdc60b8246af294d47c94ba3ae3fa2718f8647476bb683edc738a70b6dcfc4a",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 16858
+    },
+    {
+      "path": "workers/jio_tv_inspection_journal.py",
+      "sha256": "db5449af0a240da014a5eeb8d42ae19b50e80540d0469631b4b26ddbb2220958",
+      "installed_normalized_sha256": "db5449af0a240da014a5eeb8d42ae19b50e80540d0469631b4b26ddbb2220958",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9223
+    },
+    {
+      "path": "workers/jio_tv_inspection_snapshot.py",
+      "sha256": "df5d22b302a8e25ed65454e08a233a57db5967f7af1c4991df7ada8e96fce0ec",
+      "installed_normalized_sha256": "df5d22b302a8e25ed65454e08a233a57db5967f7af1c4991df7ada8e96fce0ec",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7389
+    },
+    {
+      "path": "workers/jio_tv_keypad.py",
+      "sha256": "0ef3aa307e3dc23b313e2fc934fa89fa4d539ad8623652e008d4d61892769a53",
+      "installed_normalized_sha256": "0ef3aa307e3dc23b313e2fc934fa89fa4d539ad8623652e008d4d61892769a53",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 3342
+    },
+    {
+      "path": "workers/jio_tv_location.py",
+      "sha256": "7f332c85c4c296b694ab0356b18f7c46c134b5e78fadfdf164f6e89c8afd6ef1",
+      "installed_normalized_sha256": "7f332c85c4c296b694ab0356b18f7c46c134b5e78fadfdf164f6e89c8afd6ef1",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 12473
+    },
+    {
+      "path": "workers/jio_tv_mobile_change.py",
+      "sha256": "60e37ab8cc1067ebeafdd608544b50a52a2d75ce38d7db6a9ee4ccce695e36d1",
+      "installed_normalized_sha256": "60e37ab8cc1067ebeafdd608544b50a52a2d75ce38d7db6a9ee4ccce695e36d1",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13301
+    },
+    {
+      "path": "workers/jio_tv_native_phone.py",
+      "sha256": "bb88e995032202c240304be0dbaac6c369522441563a4937c247198601b740b7",
+      "installed_normalized_sha256": "bb88e995032202c240304be0dbaac6c369522441563a4937c247198601b740b7",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 3247
+    },
+    {
+      "path": "workers/jio_tv_native_ports.py",
+      "sha256": "d92a8e3ee7c26d902fa1c099b26fa8a4b58df1a10014d12c6bfe7483c31b1306",
+      "installed_normalized_sha256": "d92a8e3ee7c26d902fa1c099b26fa8a4b58df1a10014d12c6bfe7483c31b1306",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 34853
+    },
+    {
+      "path": "workers/jio_tv_native_runtime.py",
+      "sha256": "21283fb7a601fd37f612b016d24c0d60f54104a37ee24757bb115154c3f09f6e",
+      "installed_normalized_sha256": "21283fb7a601fd37f612b016d24c0d60f54104a37ee24757bb115154c3f09f6e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 30191
+    },
+    {
+      "path": "workers/jio_tv_native_scene.py",
+      "sha256": "270ebc3fd2bf374f1eda70757b46dd20cc05379934f447d38159b946d961d0ae",
+      "installed_normalized_sha256": "270ebc3fd2bf374f1eda70757b46dd20cc05379934f447d38159b946d961d0ae",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 56754
+    },
+    {
+      "path": "workers/jio_tv_number_entry.py",
+      "sha256": "e8a20fcbffb1e67f83cdb5e4835a5822ef1c131c83a4afb4b95dfd6021bb4cfb",
+      "installed_normalized_sha256": "e8a20fcbffb1e67f83cdb5e4835a5822ef1c131c83a4afb4b95dfd6021bb4cfb",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 14667
+    },
+    {
+      "path": "workers/jio_tv_number_navigation.py",
+      "sha256": "069ae24d725f8d7d4dc329e3e383c0d14c56fb7568f4502f73114669ddd3eac7",
+      "installed_normalized_sha256": "069ae24d725f8d7d4dc329e3e383c0d14c56fb7568f4502f73114669ddd3eac7",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 26418
+    },
+    {
+      "path": "workers/jio_tv_obs.py",
+      "sha256": "c14bc3d24096d15447fc78c657fbbe049a5de90107d24d64605c544611a2589f",
+      "installed_normalized_sha256": "c14bc3d24096d15447fc78c657fbbe049a5de90107d24d64605c544611a2589f",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 22251
+    },
+    {
+      "path": "workers/jio_tv_observer.py",
+      "sha256": "750e594669963ce44c5c491206acf5dd6e4440aeff52475b5f91630a082a509b",
+      "installed_normalized_sha256": "750e594669963ce44c5c491206acf5dd6e4440aeff52475b5f91630a082a509b",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 17598
+    },
+    {
+      "path": "workers/jio_tv_ocr_geometry.py",
+      "sha256": "b3e1a9a4c9102c06201abf4d5ea99f633c8059b3a845c60c1236b0d735dc2487",
+      "installed_normalized_sha256": "b3e1a9a4c9102c06201abf4d5ea99f633c8059b3a845c60c1236b0d735dc2487",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1458
+    },
+    {
+      "path": "workers/jio_tv_ocr_process.py",
+      "sha256": "462f08bbfd0d2d4c20d19f36859a88d15d8a744832fbcdfc0d663b2c3f61032a",
+      "installed_normalized_sha256": "462f08bbfd0d2d4c20d19f36859a88d15d8a744832fbcdfc0d663b2c3f61032a",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 17801
+    },
+    {
+      "path": "workers/jio_tv_order_lane.py",
+      "sha256": "b1b7a646451fb10c5c4cbe5092fcd51a3f5470d357055aafec148e513bf1bb12",
+      "installed_normalized_sha256": "b1b7a646451fb10c5c4cbe5092fcd51a3f5470d357055aafec148e513bf1bb12",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 17817
+    },
+    {
+      "path": "workers/jio_tv_otp_entry.py",
+      "sha256": "9f673e49a7cb52bd55c5c34119f8c52789c89d1f584db69279eb864ca9404473",
+      "installed_normalized_sha256": "9f673e49a7cb52bd55c5c34119f8c52789c89d1f584db69279eb864ca9404473",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10943
+    },
+    {
+      "path": "workers/jio_tv_otp_keypad.py",
+      "sha256": "456d9a75b5527e294803848aa396d1bd74a216cda27294221dfe582eda7ce062",
+      "installed_normalized_sha256": "456d9a75b5527e294803848aa396d1bd74a216cda27294221dfe582eda7ce062",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 11487
+    },
+    {
+      "path": "workers/jio_tv_otp_navigation.py",
+      "sha256": "76402462f2b4b7df8c4c19688d621d4cf56bc31229b822dedf28e889ced7997c",
+      "installed_normalized_sha256": "76402462f2b4b7df8c4c19688d621d4cf56bc31229b822dedf28e889ced7997c",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9844
+    },
+    {
+      "path": "workers/jio_tv_otp_outcome.py",
+      "sha256": "2e8abcfe1dac8a8abdd8e591d12feb0e1eaa9624b81256564398254936fadcbb",
+      "installed_normalized_sha256": "2e8abcfe1dac8a8abdd8e591d12feb0e1eaa9624b81256564398254936fadcbb",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 14007
+    },
+    {
+      "path": "workers/jio_tv_outline_runs.py",
+      "sha256": "a680710e61e80e5def7205d4309bb0e5896cd5a63f0e1e9e36e33be973cc7299",
+      "installed_normalized_sha256": "a680710e61e80e5def7205d4309bb0e5896cd5a63f0e1e9e36e33be973cc7299",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 2986
+    },
+    {
+      "path": "workers/jio_tv_owner_test_otp.py",
+      "sha256": "db877f6f5269ba684ff976148167882fdc23c8428fe49626792bbc3918022f4e",
+      "installed_normalized_sha256": "db877f6f5269ba684ff976148167882fdc23c8428fe49626792bbc3918022f4e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 14247
+    },
+    {
+      "path": "workers/jio_tv_paired_input_observation.py",
+      "sha256": "b7b8f2754399c5b060075fc556e374bf35c5faa040cd0a75faa94ffdb852095e",
+      "installed_normalized_sha256": "b7b8f2754399c5b060075fc556e374bf35c5faa040cd0a75faa94ffdb852095e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1534
+    },
+    {
+      "path": "workers/jio_tv_passive_phone.py",
+      "sha256": "3da510752338a95fe118ee188bc949ceb5aafd8f9f74a2cb8865727cbaa5abb5",
+      "installed_normalized_sha256": "3da510752338a95fe118ee188bc949ceb5aafd8f9f74a2cb8865727cbaa5abb5",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7145
+    },
+    {
+      "path": "workers/jio_tv_phone.py",
+      "sha256": "b749f29d47679240b4b21cd5a0c823a633b6c0761300ed78f94694fc0c601417",
+      "installed_normalized_sha256": "b749f29d47679240b4b21cd5a0c823a633b6c0761300ed78f94694fc0c601417",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 40517
+    },
+    {
+      "path": "workers/jio_tv_phone_batch.py",
+      "sha256": "da3e9393353c6aaf662806f9354ea021521b0e5b40317592b36986456688df1a",
+      "installed_normalized_sha256": "da3e9393353c6aaf662806f9354ea021521b0e5b40317592b36986456688df1a",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 6729
+    },
+    {
+      "path": "workers/jio_tv_phone_evidence.py",
+      "sha256": "43cae8d385e852a3e40a44f2e591fdda6e9715f3924465f58cc56bd4e1e66a73",
+      "installed_normalized_sha256": "43cae8d385e852a3e40a44f2e591fdda6e9715f3924465f58cc56bd4e1e66a73",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 5477
+    },
+    {
+      "path": "workers/jio_tv_phone_pipe.py",
+      "sha256": "e0b545d117c9e0fe918f276e7c0df1ca499e374b4641892ae6977c1a0b85c176",
+      "installed_normalized_sha256": "e0b545d117c9e0fe918f276e7c0df1ca499e374b4641892ae6977c1a0b85c176",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 4414
+    },
+    {
+      "path": "workers/jio_tv_phone_png.py",
+      "sha256": "e6e237fef3e1c5e3a6a02a8f09695d43867df2385a2709aa0d0cc4910237bad5",
+      "installed_normalized_sha256": "e6e237fef3e1c5e3a6a02a8f09695d43867df2385a2709aa0d0cc4910237bad5",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 5940
+    },
+    {
+      "path": "workers/jio_tv_phone_raw.py",
+      "sha256": "5a0e9c5ecde1a0eeb2d2c5863e3a5a49af88e4047379804b1054c7ae0ed3bb0c",
+      "installed_normalized_sha256": "5a0e9c5ecde1a0eeb2d2c5863e3a5a49af88e4047379804b1054c7ae0ed3bb0c",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 4895
+    },
+    {
+      "path": "workers/jio_tv_phone_return.py",
+      "sha256": "484045dad137e65b03a5b8639d88286b06190347d33449b9adc5b7757c9e2d83",
+      "installed_normalized_sha256": "484045dad137e65b03a5b8639d88286b06190347d33449b9adc5b7757c9e2d83",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 8819
+    },
+    {
+      "path": "workers/jio_tv_phone_session.py",
+      "sha256": "f6c57fed0748a990d54b799384f41ae478c8ba5aaf23fae8a9182bda2322662e",
+      "installed_normalized_sha256": "f6c57fed0748a990d54b799384f41ae478c8ba5aaf23fae8a9182bda2322662e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 5778
+    },
+    {
+      "path": "workers/jio_tv_phone_snapshot.py",
+      "sha256": "d36009fa9ccda74827abae98db77c4c8362ba743878b3bf6ced4ec91a48490df",
+      "installed_normalized_sha256": "d36009fa9ccda74827abae98db77c4c8362ba743878b3bf6ced4ec91a48490df",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 3109
+    },
+    {
+      "path": "workers/jio_tv_phone_state.py",
+      "sha256": "9321e88d5ed6db896a7437a1c68358cc85027cc0290fe550ab53a2721185272c",
+      "installed_normalized_sha256": "9321e88d5ed6db896a7437a1c68358cc85027cc0290fe550ab53a2721185272c",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 6164
+    },
+    {
+      "path": "workers/jio_tv_pre_submit_limit.py",
+      "sha256": "8360afbb529aca289055ae24911cc6ed0e3df4ad378e2ecfca8fc93524a3f551",
+      "installed_normalized_sha256": "8360afbb529aca289055ae24911cc6ed0e3df4ad378e2ecfca8fc93524a3f551",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 15278
+    },
+    {
+      "path": "workers/jio_tv_preparation_return.py",
+      "sha256": "a05006d3b32e7c465e73a6e3f296215da45de3731fed012aa6b591033d9e9ae2",
+      "installed_normalized_sha256": "a05006d3b32e7c465e73a6e3f296215da45de3731fed012aa6b591033d9e9ae2",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 6218
+    },
+    {
+      "path": "workers/jio_tv_prepared_phone_tap.py",
+      "sha256": "3f4577e08e01956980a8d9b987adfafbd3012718f9931c3f5570b9efbeea746e",
+      "installed_normalized_sha256": "3f4577e08e01956980a8d9b987adfafbd3012718f9931c3f5570b9efbeea746e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 22994
+    },
+    {
+      "path": "workers/jio_tv_private_continuation.py",
+      "sha256": "d33da1ab0048e0d00b1df6b07cea70301b1837a594176f5a81536dbba7b63bd6",
+      "installed_normalized_sha256": "d33da1ab0048e0d00b1df6b07cea70301b1837a594176f5a81536dbba7b63bd6",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 6907
+    },
+    {
+      "path": "workers/jio_tv_private_dispatch.py",
+      "sha256": "3bb877a1b3f7ad1f6a199988025a4c5fdc1eb021d3867bf9b2f671bb35a31659",
+      "installed_normalized_sha256": "3bb877a1b3f7ad1f6a199988025a4c5fdc1eb021d3867bf9b2f671bb35a31659",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 19522
+    },
+    {
+      "path": "workers/jio_tv_private_guard_read.py",
+      "sha256": "42ef616860867d816b46ff954a17c8e9091beac5f58d3baaecc570cbe18641f2",
+      "installed_normalized_sha256": "42ef616860867d816b46ff954a17c8e9091beac5f58d3baaecc570cbe18641f2",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 2352
+    },
+    {
+      "path": "workers/jio_tv_production.py",
+      "sha256": "649e73f8a0606a936fb151d96b45e50dac036f9aaf96a595ecc433a0a29dd07e",
+      "installed_normalized_sha256": "649e73f8a0606a936fb151d96b45e50dac036f9aaf96a595ecc433a0a29dd07e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 15867
+    },
+    {
+      "path": "workers/jio_tv_read_authority.py",
+      "sha256": "9186d1860d06f4e7bf283f5dc7424177c440ad0e13cd2573dfcd0563ef8faa07",
+      "installed_normalized_sha256": "9186d1860d06f4e7bf283f5dc7424177c440ad0e13cd2573dfcd0563ef8faa07",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1111
+    },
+    {
+      "path": "workers/jio_tv_read_guard.py",
+      "sha256": "3b8a871f3a47261fac67e011591e8fd24fa65225dace80b35d00ad9c822d4a55",
+      "installed_normalized_sha256": "3b8a871f3a47261fac67e011591e8fd24fa65225dace80b35d00ad9c822d4a55",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10535
+    },
+    {
+      "path": "workers/jio_tv_read_handoff.py",
+      "sha256": "51d1078de8469d4b89c7ef30e09f7c164922d595e823d3b9eb2b75041cddb678",
+      "installed_normalized_sha256": "51d1078de8469d4b89c7ef30e09f7c164922d595e823d3b9eb2b75041cddb678",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13517
+    },
+    {
+      "path": "workers/jio_tv_receipt_freshness.py",
+      "sha256": "eab657ee781e710f7e3c54e83d41546397b90e57b0132a6331f062e77b379bfb",
+      "installed_normalized_sha256": "eab657ee781e710f7e3c54e83d41546397b90e57b0132a6331f062e77b379bfb",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 3791
+    },
+    {
+      "path": "workers/jio_tv_registered_number.py",
+      "sha256": "7da077ecd2d16f346b9c1b4f456b2c7cc2f55dd835dec5a72f99b0809f776d9b",
+      "installed_normalized_sha256": "7da077ecd2d16f346b9c1b4f456b2c7cc2f55dd835dec5a72f99b0809f776d9b",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 15417
+    },
+    {
+      "path": "workers/jio_tv_remote_pixels.py",
+      "sha256": "fb9c164fa0c641db149d39f72edb64e06a05d119f4c0d51b840f16f6fdf4ddfa",
+      "installed_normalized_sha256": "fb9c164fa0c641db149d39f72edb64e06a05d119f4c0d51b840f16f6fdf4ddfa",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9842
+    },
+    {
+      "path": "workers/jio_tv_remote_restore.py",
+      "sha256": "f3027b16de46e63db25ecb1fd83ac56e791df55f15efd59d34950927f2791f5d",
+      "installed_normalized_sha256": "f3027b16de46e63db25ecb1fd83ac56e791df55f15efd59d34950927f2791f5d",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 5968
+    },
+    {
+      "path": "workers/jio_tv_request.py",
+      "sha256": "76dd258bab7289538b1731c653506bcd8d0db86100db170a4818d6c11eb2f16a",
+      "installed_normalized_sha256": "76dd258bab7289538b1731c653506bcd8d0db86100db170a4818d6c11eb2f16a",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 26049
+    },
+    {
+      "path": "workers/jio_tv_request_commit.py",
+      "sha256": "9d2821a1fb390b6cd492fc44fe59bee2a2e90a7a7c303842dac065abbdd1d45d",
+      "installed_normalized_sha256": "9d2821a1fb390b6cd492fc44fe59bee2a2e90a7a7c303842dac065abbdd1d45d",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 5316
+    },
+    {
+      "path": "workers/jio_tv_request_flow.py",
+      "sha256": "e6095573a87b348ab90fa9d2acc86a56f48c048936368093559bc126a2df4a60",
+      "installed_normalized_sha256": "e6095573a87b348ab90fa9d2acc86a56f48c048936368093559bc126a2df4a60",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 38582
+    },
+    {
+      "path": "workers/jio_tv_request_guard_read.py",
+      "sha256": "546ec38404932c363ecb0d668dd07eca7c0c7471207f4cb235706dd67fbb6b97",
+      "installed_normalized_sha256": "546ec38404932c363ecb0d668dd07eca7c0c7471207f4cb235706dd67fbb6b97",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 4555
+    },
+    {
+      "path": "workers/jio_tv_request_handoff.py",
+      "sha256": "117cd7c333e0544d851e29533d7dd625f6f807696767e25ef13e1f39b5236ad1",
+      "installed_normalized_sha256": "117cd7c333e0544d851e29533d7dd625f6f807696767e25ef13e1f39b5236ad1",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 6587
+    },
+    {
+      "path": "workers/jio_tv_request_reference.py",
+      "sha256": "5cb23e44b8f104cc688ad5a2c07ea94cdecd1881d52c028d2cf95035ba1a34c0",
+      "installed_normalized_sha256": "5cb23e44b8f104cc688ad5a2c07ea94cdecd1881d52c028d2cf95035ba1a34c0",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1785
+    },
+    {
+      "path": "workers/jio_tv_resend.py",
+      "sha256": "1652456216da27b5f4bdc3ae36b59ee8bbecfefbfd833c2a1d0520bd0a8878f1",
+      "installed_normalized_sha256": "1652456216da27b5f4bdc3ae36b59ee8bbecfefbfd833c2a1d0520bd0a8878f1",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10458
+    },
+    {
+      "path": "workers/jio_tv_resend_handoff.py",
+      "sha256": "297ebe7ffa2d23228a33d645fd4cc8d44421cf3e47c184832b4277fa81720c7e",
+      "installed_normalized_sha256": "297ebe7ffa2d23228a33d645fd4cc8d44421cf3e47c184832b4277fa81720c7e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 20729
+    },
+    {
+      "path": "workers/jio_tv_runtime.py",
+      "sha256": "498e32ca5299c47a903d0aefaabc2a3b1e520255d93877c63c4124c22510eae7",
+      "installed_normalized_sha256": "498e32ca5299c47a903d0aefaabc2a3b1e520255d93877c63c4124c22510eae7",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 15812
+    },
+    {
+      "path": "workers/jio_tv_same_number.py",
+      "sha256": "071bb1c09adc2650ad87dd796e4f0d6e6f53fe821071858a1d7a6c512bdc7aa7",
+      "installed_normalized_sha256": "071bb1c09adc2650ad87dd796e4f0d6e6f53fe821071858a1d7a6c512bdc7aa7",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 5057
+    },
+    {
+      "path": "workers/jio_tv_scene.py",
+      "sha256": "b4d8302251f9a315014a926c1391886a4eb2baf60e24b34c974b990b05d3e9b4",
+      "installed_normalized_sha256": "b4d8302251f9a315014a926c1391886a4eb2baf60e24b34c974b990b05d3e9b4",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 12409
+    },
+    {
+      "path": "workers/jio_tv_scene_read_bracket.py",
+      "sha256": "b8296d71bbe1c3ea2c0d304f27affe0edca84d16a2bf458735fbec0a7a76143e",
+      "installed_normalized_sha256": "b8296d71bbe1c3ea2c0d304f27affe0edca84d16a2bf458735fbec0a7a76143e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 13479
+    },
+    {
+      "path": "workers/jio_tv_shared_private_guard.py",
+      "sha256": "63c53801a5db4f98e1bcd1e491360644577eab3c56a299155eb79dff60ecd097",
+      "installed_normalized_sha256": "63c53801a5db4f98e1bcd1e491360644577eab3c56a299155eb79dff60ecd097",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 3690
+    },
+    {
+      "path": "workers/jio_tv_standby.py",
+      "sha256": "01a9cd506836929b2e62f5d7ad4cbf11d1d84962135eeb7455ab75e6cb6afe9b",
+      "installed_normalized_sha256": "01a9cd506836929b2e62f5d7ad4cbf11d1d84962135eeb7455ab75e6cb6afe9b",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 61962
+    },
+    {
+      "path": "workers/jio_tv_temporary_retry.py",
+      "sha256": "6095f420b2f0e382e2aabf237d48c1d585ae1ac138e3409c37aad45952f45382",
+      "installed_normalized_sha256": "6095f420b2f0e382e2aabf237d48c1d585ae1ac138e3409c37aad45952f45382",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 5284
+    },
+    {
+      "path": "workers/jio_tv_three_phase_binary.py",
+      "sha256": "bee12713c8470a4671d146662c9692022653f2845884efec6a238ac1c29b18ca",
+      "installed_normalized_sha256": "bee12713c8470a4671d146662c9692022653f2845884efec6a238ac1c29b18ca",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 4314
+    },
+    {
+      "path": "workers/jio_tv_three_phase_phone.py",
+      "sha256": "15b783502db8807a3855e03d214df1ae7932d62a498a60a0575a0a4e84b37c19",
+      "installed_normalized_sha256": "15b783502db8807a3855e03d214df1ae7932d62a498a60a0575a0a4e84b37c19",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 22815
+    },
+    {
+      "path": "workers/jio_tv_three_phase_raw.py",
+      "sha256": "99f9bc8234cf5f551479806a2f1b23339ce57e24d372f34669385f79e11a69a7",
+      "installed_normalized_sha256": "99f9bc8234cf5f551479806a2f1b23339ce57e24d372f34669385f79e11a69a7",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 4543
+    },
+    {
+      "path": "workers/jio_tv_three_phase_scene.py",
+      "sha256": "0e36af2e0e33da98b24e43113b77dbfc127684f17d4e505e725fd82007b500f4",
+      "installed_normalized_sha256": "0e36af2e0e33da98b24e43113b77dbfc127684f17d4e505e725fd82007b500f4",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 11036
+    },
+    {
+      "path": "workers/jio_tv_unedited_editor_exit.py",
+      "sha256": "9f49c06c0455f3ab65b5f46dbf78346a60759f50a97bb83a3395ccce8fc7adbe",
+      "installed_normalized_sha256": "9f49c06c0455f3ab65b5f46dbf78346a60759f50a97bb83a3395ccce8fc7adbe",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 2717
+    },
+    {
+      "path": "workers/jio_tv_unknown_disposition.py",
+      "sha256": "0aaf415baded95d3cf4f3a9fa089e2b22d9ea52324ca297281f57db8fc4808f5",
+      "installed_normalized_sha256": "0aaf415baded95d3cf4f3a9fa089e2b22d9ea52324ca297281f57db8fc4808f5",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9365
+    },
+    {
+      "path": "workers/jio_tv_verified_checkpoint.py",
+      "sha256": "41da5301c6e524bb3d38d3d5f56215abf6e23fbfdef8f61498023a01058a3bfd",
+      "installed_normalized_sha256": "41da5301c6e524bb3d38d3d5f56215abf6e23fbfdef8f61498023a01058a3bfd",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7484
+    },
+    {
+      "path": "workers/jio_tv_verify.py",
+      "sha256": "e38332b3c69f5bef2c4fb99f20bc2b9206fa6afd7d2f9670d2c25c4eab79bce2",
+      "installed_normalized_sha256": "e38332b3c69f5bef2c4fb99f20bc2b9206fa6afd7d2f9670d2c25c4eab79bce2",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 18754
+    },
+    {
+      "path": "workers/jio_tv_verify_flow.py",
+      "sha256": "b9fccc2b2cbcbd03c0baada25dda66c2d5eb937b8d2d3542505f4ab441efc192",
+      "installed_normalized_sha256": "b9fccc2b2cbcbd03c0baada25dda66c2d5eb937b8d2d3542505f4ab441efc192",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 20782
+    },
+    {
+      "path": "workers/jio_tv_verify_guard_read.py",
+      "sha256": "4184e07ce35afd8cf32e7f859cd1b23d2d3c077186c5ce8b3577e9e318d720fc",
+      "installed_normalized_sha256": "4184e07ce35afd8cf32e7f859cd1b23d2d3c077186c5ce8b3577e9e318d720fc",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 7192
+    },
+    {
+      "path": "workers/jio_tv_visual_phone.py",
+      "sha256": "fbeba92785a1331807cf74f3e8325a3d47e435c92ba6e3e995046d9b65f09495",
+      "installed_normalized_sha256": "fbeba92785a1331807cf74f3e8325a3d47e435c92ba6e3e995046d9b65f09495",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 10159
+    },
+    {
+      "path": "workers/jio_tv_warm_phone.py",
+      "sha256": "e21d7d3c77eb3c2736952750a46a112b7e49b1b1e046a63ec70d6e7dd10f15fc",
+      "installed_normalized_sha256": "e21d7d3c77eb3c2736952750a46a112b7e49b1b1e046a63ec70d6e7dd10f15fc",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 15365
+    },
+    {
+      "path": "workers/jio_tv_window_bundle.py",
+      "sha256": "8039dfb0a466083b7d74071f6d80dffe3469cbcba2a2ca4df61430d9e3a93e7e",
+      "installed_normalized_sha256": "8039dfb0a466083b7d74071f6d80dffe3469cbcba2a2ca4df61430d9e3a93e7e",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 1667
+    },
+    {
+      "path": "workers/jio_web_api.py",
+      "sha256": "c778100c20599ff10866c97dcca94f0153d0c986b91ca1e8e4353b81cdb342b6",
+      "installed_normalized_sha256": "c778100c20599ff10866c97dcca94f0153d0c986b91ca1e8e4353b81cdb342b6",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 44342
+    },
+    {
+      "path": "workers/jio_web_login.py",
+      "sha256": "5ee25aecc55fc5faecd04ced172c1beb3b598d32ff3a2b4d792c9bfa78809c2b",
+      "installed_normalized_sha256": "5ee25aecc55fc5faecd04ced172c1beb3b598d32ff3a2b4d792c9bfa78809c2b",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 23857
+    },
+    {
+      "path": "workers/jio_web_release.py",
+      "sha256": "e0ae2c08c46f3b5cf4c82cc642f1664f252b9a49b0350f6d2f2d604f2e93ae9a",
+      "installed_normalized_sha256": "e0ae2c08c46f3b5cf4c82cc642f1664f252b9a49b0350f6d2f2d604f2e93ae9a",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 2541
+    },
+    {
+      "path": "workers/jio_web_smoke.py",
+      "sha256": "e20a0f5766b40acff179df6014525e970eb8a3bcdccd7233ef8c824da8e244e0",
+      "installed_normalized_sha256": "e20a0f5766b40acff179df6014525e970eb8a3bcdccd7233ef8c824da8e244e0",
+      "exact_normalized_source": true,
+      "fixture_anonymization": {},
+      "bytes": 9271
+    }
+  ],
+  "outside_scope_dependencies": [
+    "admin/broadcast.py",
+    "admin/orders.py",
+    "admin/services.py",
+    "admin/telegram_accounts.py",
+    "handlers/assisted_access.py",
+    "handlers/catalog.py",
+    "handlers/razorpay.py",
+    "handlers/user.py",
+    "shop_api/indexes.py",
+    "storefronts/billing.py",
+    "storefronts/coupons.py",
+    "storefronts/order_access.py",
+    "storefronts/order_payments.py",
+    "storefronts/origin.py",
+    "storefronts/payments.py",
+    "storefronts/reminders.py",
+    "storefronts/reports.py",
+    "storefronts/transport.py",
+    "storefronts/wallet_notices.py",
+    "tests/conftest.py",
+    "tests/test_checkout_idempotency.py",
+    "tests/test_supplier_catalog.py"
+  ],
+  "original_values_in_alias_maps_exported": false,
+  "public_phone_alias_prefix": "900010",
+  "aliases_are_synthetic_offline_test_data_not_contact_targets": true
+}
